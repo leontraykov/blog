@@ -1,0 +1,213 @@
+<nav class="fixed top-0 left-0 right-0 py-4 shadow-xl bg-gradient-to-br from-blue-800 to-teal-600 z-50">
+  <div class="absolute inset-0 bg-white/10 backdrop-blur-md border-b border-white/20"></div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-4 md:px-6">
+    <div class="flex justify-between items-center">
+      <!-- Logo -->
+      <div class="flex items-center">
+        <%= link_to root_path, data: { turbo: false }, class: "flex items-center gap-3 text-decoration-none transition-transform duration-300 hover:-translate-y-0.5" do %>
+          <span class="text-3xl font-bold text-white drop-shadow-md">Blog</span>
+        <% end %>
+      </div>
+
+      <!-- Desktop Nav -->
+      <div class="hidden lg:flex items-center justify-between flex-1 ml-12">
+        <div class="flex gap-2">
+          <%= link_to blog_path,
+            class: "group relative text-white font-medium text-sm transition-all duration-300 hover:-translate-y-0.5 #{'bg-white/20 rounded-full shadow-inner' if current_page?(blog_path)}",
+            data: { turbo: false } do %>
+            <span class="relative flex items-center gap-2 px-5 py-2.5 rounded-full overflow-hidden transition-all duration-300">
+              <span class="absolute inset-0 bg-white/15 translate-y-full group-hover:translate-y-0 transition-transform duration-300 rounded-full"></span>
+              <span class="relative text-lg">🖼️</span>
+              <span class="relative text-xl"><%= t('navbar.blog') %></span>
+            </span>
+          <% end %>
+
+          <% if admin_signed_in? %>
+            <%= link_to admin_path,
+              class: "group relative text-white font-medium text-sm transition-all duration-300 hover:-translate-y-0.5 #{'bg-white/20 rounded-full shadow-inner' if request.path.start_with?('/admin')}" do %>
+              <span class="relative flex items-center gap-2 px-5 py-2.5 rounded-full overflow-hidden transition-all duration-300">
+                <span class="absolute inset-0 bg-white/15 translate-y-full group-hover:translate-y-0 transition-transform duration-300 rounded-full"></span>
+                <span class="relative text-lg">👮</span>
+                <span class="relative text-xl"><%= t('navbar.admin') %></span>
+              </span>
+            <% end %>
+          <% end %>
+        </div>
+
+        <!-- Language Switcher -->
+        <div class="relative" data-controller="dropdown" data-action="click@window->dropdown#hide">
+          <button
+            data-action="click->dropdown#toggle"
+            class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 text-white hover:bg-white/20 transition-all">
+            <span>
+              <%= case I18n.locale
+                  when :en then "🇬🇧"
+                  when :es then "🇪🇦"
+                  when :ru then "🇷🇺"
+                  when :de then "🇩🇪"
+                  when :fr then "🇫🇷"
+                  end %>
+            </span>
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+            </svg>
+          </button>
+
+          <div data-dropdown-target="menu"
+            class="absolute right-0 mt-2 bg-white/50 backdrop-blur-xl shadow-xl rounded-2xl border border-white/20 p-2 hidden">
+            <% (I18n.available_locales - [I18n.locale]).each do |loc| %>
+              <% flag = { en: "🇬🇧", es: "🇪🇦", ru: "🇷🇺", de: "🇩🇪", fr: "🇫🇷" }[loc] %>
+              <%= link_to url_for(locale: loc),
+                  data: { turbo: false },
+                  aria: { label: loc.to_s },
+                  class: "flex items-center gap-3 px-4 py-2 rounded-xl text-gray-800 hover:bg-blue-100/40 transition-all" do %>
+                <span><%= flag %></span>
+              <% end %>
+            <% end %>
+          </div>
+        </div>
+
+        <!-- Sign in/out -->
+        <div class="flex items-center gap-2">
+          <% if admin_signed_in? %>
+            <%= form_with url: admin_session_path, method: :delete, local: true, class: "inline" do |form| %>
+              <%= form.button type: "submit", class: "group relative text-white font-medium text-sm transition-all duration-300 hover:-translate-y-0.5" do %>
+                <span class="relative flex items-center gap-2 px-5 py-2.5 rounded-full overflow-hidden transition-all duration-300">
+                  <span class="absolute inset-0 bg-white/15 translate-y-full group-hover:translate-y-0 transition-transform duration-300 rounded-full"></span>
+                  <svg class="relative w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                    <path fill-rule="evenodd" d="M16.5 3.75a1.5 1.5 0 011.5 1.5v13.5a1.5 1.5 0 01-1.5 1.5h-6a1.5 1.5 0 01-1.5-1.5V15a.75.75 0 00-1.5 0v3.75a3 3 0 003 3h6a3 3 0 003-3V5.25a3 3 0 00-3-3h-6a3 3 0 00-3 3V9A.75.75 0 109 9V5.25a1.5 1.5 0 011.5-1.5h6ZM5.78 8.47a.75.75 0 00-1.06 0l-3 3a.75.75 0 000 1.06l3 3a.75.75 0 001.06-1.06l-1.72-1.72H15a.75.75 0 000-1.5H4.06l1.72-1.72a.75.75 0 000-1.06Z" clip-rule="evenodd"></path>
+                  </svg>
+                </span>
+              <% end %>
+            <% end %>
+          <% else %>
+            <%= link_to new_admin_session_path, aria: { label: "Sign in" },
+                class: "group relative text-white font-medium text-sm transition-all duration-300 hover:-translate-y-0.5" do %>
+              <span class="relative flex items-center gap-2 px-5 py-2.5 rounded-full overflow-hidden transition-all duration-300">
+                <span class="absolute inset-0 bg-white/15 translate-y-full group-hover:translate-y-0 transition-transform duration-300 rounded-full"></span>
+                <svg class="relative w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" d="M16.5 3.75a1.5 1.5 0 0 1 1.5 1.5v13.5a1.5 1.5 0 0 1-1.5 1.5h-6a1.5 1.5 0 0 1-1.5-1.5V15a.75.75 0 0 0-1.5 0v3.75a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5.25a3 3 0 0 0-3-3h-6a3 3 0 0 0-3 3V9A.75.75 0 1 0 9 9V5.25a1.5 1.5 0 0 1 1.5-1.5h6Zm-5.03 4.72a.75.75 0 0 0 0 1.06l1.72 1.72H2.25a.75.75 0 0 0 0 1.5h10.94l-1.72 1.72a.75.75 0 1 0 1.06 1.06l3-3a.75.75 0 0 0 0-1.06l-3-3a.75.75 0 0 0-1.06 0Z" clip-rule="evenodd" />
+                </svg>
+              </span>
+            <% end %>
+          <% end %>
+        </div>
+      </div>
+
+      <!-- Mobile Toggle -->
+      <button id="mobile-menu-toggle" type="button"
+        class="lg:hidden flex flex-col gap-1.5 p-1.5 bg-white/10 border border-white/20 rounded-lg transition-all duration-300 hover:bg-white/20 text-white relative w-10 h-10 items-center justify-center"
+        aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="hamburger-line w-5 h-0.5 bg-white rounded-full transition-all duration-300 origin-center"></span>
+        <span class="hamburger-line w-5 h-0.5 bg-white rounded-full transition-all duration-300"></span>
+        <span class="hamburger-line w-5 h-0.5 bg-white rounded-full transition-all duration-300 origin-center"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu"
+      class="lg:hidden absolute top-full left-0 right-0 bg-gradient-to-tr from-blue-600 to-teal-600 px-6 py-6 mt-4 border-t border-white/10 shadow-2xl z-50 overflow-hidden max-h-0 opacity-0 pointer-events-none transition-all duration-500 ease-in-out">
+      <div class="grid grid-cols-2 gap-8">
+        <%= link_to blog_path,
+          class: "flex flex-col items-center gap-2 p-4 rounded-4xl transition-all duration-300 border border-white/20 shadow-lg hover:bg-white/10 active:scale-95 #{'bg-white/20 shadow-inner' if current_page?(blog_path)}",
+          data: { turbo: false } do %>
+          <div class="text-4xl">🖼️</div>
+          <span class="text-white font-medium text-center"><%= t('navbar.blog') %></span>
+        <% end %>
+
+        <% if admin_signed_in? %>
+          <%= link_to admin_path,
+            class: "flex flex-col items-center gap-2 p-4 rounded-4xl transition-all duration-300 border border-white/20 shadow-lg hover:bg-white/10 active:scale-95 #{'bg-white/20 shadow-inner' if request.path.start_with?('/admin')}",
+            data: { turbo: false } do %>
+            <div class="text-4xl">👮</div>
+            <span class="text-white font-medium text-center"><%= t('navbar.admin') %></span>
+          <% end %>
+        <% end %>
+      </div>
+
+      <div class="mt-8 flex justify-center">
+        <div class="flex items-center gap-3">
+          <% { en: "🇬🇧", es: "🇪🇦", de: "🇩🇪", fr: "🇫🇷", ru: "🇷🇺" }.each do |loc, flag| %>
+            <%= link_to url_for(locale: loc), data: { turbo: false }, aria: { label: loc.to_s },
+              class: "px-3 py-1.5 rounded-full text-2xl font-medium transition-all #{I18n.locale == loc ? 'bg-white/20 text-white' : 'text-white/70 hover:text-white'}" do %>
+              <%= flag %>
+            <% end %>
+          <% end %>
+        </div>
+      </div>
+
+      <div class="flex justify-center pt-6 mt-6 border-t border-white/10">
+        <% if admin_signed_in? %>
+          <%= form_with url: admin_session_path, method: :delete, local: true, class: "inline" do |form| %>
+            <%= form.button type: "submit",
+              class: "p-3 bg-white/10 border border-white/20 rounded-xl shadow-lg transition-all duration-300 hover:bg-red-500/20 hover:border-red-500/30 active:scale-95" do %>
+              <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" d="M16.5 3.75a1.5 1.5 0 011.5 1.5v13.5a1.5 1.5 0 01-1.5 1.5h-6a1.5 1.5 0 01-1.5-1.5V15a.75.75 0 00-1.5 0v3.75a3 3 0 003 3h6a3 3 0 003-3V5.25a3 3 0 00-3-3h-6a3 3 0 00-3 3V9A.75.75 0 109 9V5.25a1.5 1.5 0 011.5-1.5h6ZM5.78 8.47a.75.75 0 00-1.06 0l-3 3a.75.75 0 000 1.06l3 3a.75.75 0 001.06-1.06l-1.72-1.72H15a.75.75 0 000-1.5H4.06l1.72-1.72a.75.75 0 000-1.06Z" />
+              </svg>
+            <% end %>
+          <% end %>
+        <% else %>
+          <%= link_to new_admin_session_path, aria: { label: "Sign in" },
+            class: "p-3 bg-white/10 border border-white/20 rounded-xl shadow-lg transition-all duration-300 hover:bg-blue-500/20 hover:border-blue-500/30 active:scale-95" do %>
+            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path fill-rule="evenodd" d="M16.5 3.75a1.5 1.5 0 0 1 1.5 1.5v13.5a1.5 1.5 0 0 1-1.5 1.5h-6a1.5 1.5 0 0 1-1.5-1.5V15a.75.75 0 0 0-1.5 0v3.75a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5.25a3 3 0 0 0-3-3h-6a3 3 0 0 0-3 3V9A.75.75 0 1 0 9 9V5.25a1.5 1.5 0 0 1 1.5-1.5h6Zm-5.03 4.72a.75.75 0 0 0 0 1.06l1.72 1.72H2.25a.75.75 0 0 0 0 1.5h10.94l-1.72 1.72a.75.75 0 1 0 1.06 1.06l3-3a.75.75 0 0 0 0-1.06l-3-3a.75.75 0 0 0-1.06 0Z" />
+            </svg>
+          <% end %>
+        <% end %>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div id="mobile-menu-backdrop"
+     class="fixed left-0 right-0 bottom-0 bg-black/50 backdrop-blur-sm z-40 lg:hidden opacity-0 pointer-events-none transition-opacity duration-300"
+     style="top: 88px;">
+</div>
+
+<style>
+  #mobile-menu-toggle.active .hamburger-line:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+  #mobile-menu-toggle.active .hamburger-line:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  #mobile-menu-toggle.active .hamburger-line:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+  #mobile-menu.menu-open { max-height: 80vh; opacity: 1; pointer-events: auto; }
+  #mobile-menu-backdrop.active { opacity: 1; pointer-events: auto; }
+</style>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const toggle = document.getElementById('mobile-menu-toggle');
+    const menu = document.getElementById('mobile-menu');
+    const backdrop = document.getElementById('mobile-menu-backdrop');
+
+    function toggleMenu() {
+      const isOpen = toggle.classList.contains('active');
+      toggle.classList.toggle('active');
+      menu.classList.toggle('menu-open');
+      backdrop.classList.toggle('active');
+      toggle.setAttribute('aria-expanded', !isOpen);
+      document.body.style.overflow = isOpen ? '' : 'hidden';
+    }
+
+    toggle.addEventListener('click', toggleMenu);
+    backdrop.addEventListener('click', toggleMenu);
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => setTimeout(toggleMenu, 150));
+    });
+  });
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const navbar = document.querySelector('nav');
+    let lastScrollTop = window.pageYOffset || document.documentElement.scrollTop;
+    let isHidden = false;
+    navbar.style.transition = 'transform 0.3s ease, background 0.3s ease';
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      const delta = scrollTop - lastScrollTop;
+      if (Math.abs(delta) < 2) return;
+      if (delta > 20 && scrollTop > 80 && !isHidden) { navbar.style.transform = 'translateY(-100%)'; isHidden = true; }
+      else if (delta < -10 && isHidden) { navbar.style.transform = 'translateY(0)'; isHidden = false; }
+      lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+    });
+  });
+</script>

@@ -1,0 +1,329 @@
+en:
+  hero:
+    title_line1: "It's always Sunny in"
+    title_line2: "Dominican Republic"
+    subtitle: "North Coast Dominican Republic"
+    description: "Jump down waterfalls, sail the Caribbean, race buggies through jungle trails from Sosua and Cabarete"
+    explore_tours: "View Tours"
+    get_in_touch: "Ask a Question"
+
+  why_choose_us:
+    sunny_days: "Sunny Days per Year"
+    google_rating: "Google Rating"
+    top_adventures: "Top Adventures"
+    hotel_pickup: "Hotel Pickup Included"
+
+  seo_content:
+    title: "Puerto Plata Tours and Excursions"
+    intro: "Puerto Plata excursions for visitors staying in Sosua, Cabarete or arriving at Amber Cove cruise port. We organize tours across the north coast of the Dominican Republic with convenient hotel pickup."
+    details: "Jump the Damajagua Waterfalls, ride horses along the beach, zipline through mountain forests, sail on catamaran cruises, charter deep sea fishing boats or drive off-road buggies. Small groups, clear meeting points and reliable pickup from hotels and cruise ports."
+    coverage_title: "Pickup Areas"
+    location_1: "Sosua & Cabarete"
+    location_2: "Playa Dorada & Cofresi"
+    location_3: "Amber Cove & Taino Bay Cruise Ports"
+    location_4: "Puerto Plata Hotels"
+    feature_1: "5.0 Google rating"
+    feature_2: "Hotel pickup included"
+    feature_3: "Suitable for cruise passengers"
+
+  google_reviews:
+    rating: "5.0 on Google"
+    title: "Guest Reviews"
+    review_1: "Great day overall. The guide explained everything clearly and the schedule was well organized."
+    review_2: "Very good value for the price. Friendly team and smooth pickup from our hotel."
+    review_3: "On time, professional and easy to communicate with. Would book again."
+    country_us: "United States"
+    country_canada: "Canada"
+    country_france: "France"
+    read_more: "Read all reviews on Google Maps"
+
+  home_tours:
+    title: "Popular Puerto Plata Tours"
+    subtitle: "What our guests love most"
+    view_all: "View All Tours"
+    no_tours: "No tours available at the moment."
+
+  blog_section:
+    label: "From the Blog"
+    title: "Latest Stories"
+    view_all: "View All"
+    view_all_articles: "View All Articles"
+    min_read: "min read"
+    read_also: "Read also"
+    cta_title: "Ready for Adventure?"
+    cta_description: "Book your dream excursion and create unforgettable memories in Dominican Republic!"
+    cta_button_text: "View All Tours"
+    views: "views"
+    min_short: "min"
+    share_article: "Share this article"
+    email_button: "Email"
+    email_body_prefix: "Check out this article:"
+    back_to_articles: "Back to all articles"
+
+  blog_index:
+    title: "Travel Blog"
+    subtitle: "Stories and guides from the north coast of Dominican Republic"
+    featured: "⭐ Featured"
+    recent_articles: "Latest Posts"
+    min_read: "min read"
+    min: "min"
+    views: "views"
+    no_articles_title: "Coming Soon"
+    no_articles_text: "New posts and guides are on the way."
+
+  tours_index:
+    title: "All Tours & Excursions"
+    description: "Browse our full catalog of tours and excursions. Departures from Sosua, Cabarete, and Amber Cove cruise port. Hotel pickup included, professional guides."
+    count: "Adventures Available"
+    free_pickup: "Free Hotel Pickup"
+    rating: "Rating"
+    no_tours_title: "No Tours Available Yet"
+    no_tours_text: "New adventures launching soon. Check back later!"
+
+  tour_card:
+    default_category: "Adventure"
+    max_participants: "Max %{count}"
+    per_person: "per person"
+    book_now: "Book Now"
+
+  tours_show:
+    book_this_tour: "Book Now"
+    island_paradise: "Island paradise"
+    default_category: "Adventure"
+
+  tour_features:
+    max_group: "Max Group"
+    people_count: "%{count} people"
+    duration: "Duration"
+    price: "Price"
+    price_value: "$%{price} per person"
+    whats_included: "What's Included"
+
+  tour_cross_sell:
+    title: "You Might Also Like"
+    price_per_person: "$%{price} per person"
+
+  booking_form:
+    title: "Book Tour"
+    subtitle: "Reserve your spot today"
+    errors:
+      title: "Please fix errors:"
+    fields:
+      guest_name: "Full Name"
+      guest_phone: "Phone"
+      guest_email: "Email"
+      tour_date: "Date"
+      adults: "Adults"
+      children: "Children"
+      pickup_point: "Pickup Location"
+      notes: "Special Requests"
+    placeholders:
+      guest_name: "Your full name"
+      guest_phone: "+1 (849) 123-4567"
+      guest_email: "your.email@example.com"
+      tour_date: "Select date"
+      pickup_point: "Hotel or address"
+      notes: "Special requests or dietary restrictions"
+    hints:
+      tour_date: "Available dates only"
+    pricing:
+      adults: "Adults"
+      children: "Children"
+      total: "Total"
+    submit: "Book Now"
+    recaptcha:
+      text: "Protected by reCAPTCHA and Google"
+      privacy: "Privacy Policy"
+      and: "and"
+      terms: "Terms of Service"
+      apply: "apply."
+
+  cars_index:
+    title: "Rent a Car in Dominican Republic"
+    subtitle: "Choose from our selection of quality rental cars. Explore the Dominican Republic at your own pace with competitive prices and excellent service."
+    no_cars_title: "No Cars Available Yet"
+    no_cars_text: "Check back soon for our car rental options!"
+    intro_text: "Explore the Dominican Republic at your own pace with a reliable rental car. We offer well-maintained vehicles with automatic transmission, air conditioning, and insurance included. Pick up in Sosua or Puerto Plata, drive along the stunning north coast — from hidden beaches to mountain villages. Whether you need a compact car for city trips or an SUV for off-road adventures, we have the right option for your stay."
+
+  apartments_index:
+    title: "Vacation Rentals in Dominican Republic"
+    subtitle: "Book comfortable apartments and vacation rentals in the Dominican Republic. Beachfront properties with stunning views and great locations."
+    no_apartments_title: "No Apartments Available Yet"
+    no_apartments_text: "Check back soon for our vacation rental options!"
+    intro_text: "Find your perfect stay on the north coast of the Dominican Republic. Our apartments and villas in Sosua and Puerto Plata offer comfort, privacy, and ocean views at fair prices. From cozy studios for couples to spacious multi-bedroom apartments for families — all equipped with Wi-Fi, air conditioning, and kitchen facilities. Stay like a local, just steps from the beach."
+
+  contact:
+    title: "Contact"
+    about_title: "About "
+    about_text: "Local tour operator based in Puerto Plata. We run tours across the north coast with hotel pickup from Sosua, Cabarete, and cruise ports."
+    schedule: "Open 24/7"
+    small_groups_title: "Small Groups"
+    small_groups_text: "Personalized tours, never overcrowded"
+    support_title: "Always Available"
+    support_text: "Phone, WhatsApp, email anytime"
+    price_title: "Clear Pricing"
+    price_text: "No hidden fees, pay what you see"
+    safe_title: "Safe & Insured"
+    safe_text: "Insurance and safety protocols included"
+    faq_title: "Common Questions"
+    faq_q1: "How far in advance should I book?"
+    faq_a1: "We recommend 5-7 days ahead, at least 48 hours. Peak season (Dec-Apr) books up faster. Same-day bookings sometimes possible."
+    faq_q2: "Do you provide hotel pickup?"
+    faq_a2: "Yes, free pickup from Puerto Plata, Sosua, Cabarete hotels. Just tell us your hotel when booking."
+    faq_q3: "What languages do guides speak?"
+    faq_a3: "English and Spanish. Other languages (French, German, Russian) available with advance notice."
+    faq_q4: "Are children welcome?"
+    faq_a4: "Yes, most tours are family-friendly with special rates for kids. Some activities have age restrictions."
+
+  booking:
+    received:
+      title: "Booking Received ✨"
+      subtitle: "We’re reviewing your request and will confirm it shortly."
+      booking_number: "Booking #"
+
+      your_experience: "Your Experience"
+      view_details: "View details"
+
+      date: "Date"
+      duration: "Duration"
+      group_size: "Group Size"
+      participants: "Participants"
+      category: "Category"
+      default_category: "Adventure"
+      price_per_adult: "Price / Adult"
+
+      up_to_guests:
+        one: "Up to %{count} guest"
+        other: "Up to %{count} guests"
+
+      adults:
+        one: "%{count} Adult"
+        other: "%{count} Adults"
+
+      children:
+        one: "%{count} Child"
+        other: "%{count} Children"
+
+      guest_information: "Guest Information"
+      name: "Name"
+      email: "Email"
+      phone: "Phone"
+      special_requests: "Special Requests"
+
+      total_paid: "Total Paid"
+      status: "Status"
+
+      next_steps_title: "What Happens Next"
+      step1: "You’ll receive a confirmation email within 15 minutes."
+      step2: "Our manager will contact you within 24 hours."
+      step3: "Get ready for an unforgettable experience 🌴"
+
+      explore_more: "Explore More Experiences"
+      contact_support: "Contact Support"
+
+    statuses:
+      pending: "Pending Confirmation"
+      confirmed: "Confirmed"
+      cancelled: "Cancelled"
+      completed: "Completed"
+
+  booking_status:
+    search_another: "Search Another Booking"
+    found_title: "Booking Found!"
+    confirmation_number: "Confirmation #"
+    
+    status_pending_title: "Your booking is pending confirmation"
+    status_confirmed_title: "Your booking is confirmed!"
+    status_cancelled_title: "Your booking has been cancelled"
+    
+    status_pending_description: "We will contact you within 24 hours to confirm all details."
+    status_confirmed_description: "Get ready for an amazing experience! Final details will be sent closer to the date."
+    status_cancelled_description: "If you have any questions about the cancellation, please contact us."
+    
+    bookable_types:
+      tour: "Tour"
+      car: "Car"
+      apartment: "Apartment"
+    
+    details: "Details"
+    default_category: "Adventure"
+    your_booking_details: "Your Booking Details"
+    
+    fields:
+      duration: "Duration"
+      category: "Category"
+      model_year: "Model / Year"
+      seats: "Seats"
+      transmission: "Transmission"
+      fuel_type: "Fuel Type"
+      bedrooms: "Bedrooms"
+      bathrooms: "Bathrooms"
+      max_guests: "Max Guests"
+      address: "Address"
+      guest_name: "Guest Name"
+      email: "Email"
+      phone: "Phone"
+      pickup_location: "Pickup Location"
+      return_location: "Return Location"
+      tour_date: "Tour Date"
+      participants: "Participants"
+      pickup_date: "Pickup Date"
+      return_date: "Return Date"
+      rental_duration: "Rental Duration"
+      checkin: "Check-in"
+      checkout: "Check-out"
+      guests: "Guests"
+      nights: "Nights"
+      special_requests: "Special Requests"
+    
+    adults_count:
+      one: "%{count} Adult"
+      other: "%{count} Adults"
+    children_count:
+      one: "%{count} Child"
+      other: "%{count} Children"
+    days_count:
+      one: "%{count} day"
+      other: "%{count} days"
+    guests_count:
+      one: "%{count} Guest"
+      other: "%{count} Guests"
+    nights_count:
+      one: "%{count} night"
+      other: "%{count} nights"
+    day:
+      one: "day"
+      other: "days"
+    night:
+      one: "night"
+      other: "nights"
+    
+    at: "at"
+    total_amount: "Total Amount"
+    paid: "Paid"
+    security_deposit: "Security Deposit (refundable)"
+    questions: "Questions about your booking?"
+
+    page_title: "Check Your Booking"
+    page_subtitle: "Enter your email and booking number to see your reservation"
+    find_info_title: "Where to find your booking number"
+    find_info_text: "After booking, you received a confirmation email with your booking number (like 1, 2, 3...). Use that number and your email to check tour details, payment status, and meeting point."
+    email_label: "Email Address"
+    email_placeholder: "Enter the email used for booking"
+    email_hint: "Same email you used when booking"
+    booking_id_label: "Booking Number"
+    booking_id_placeholder: "e.g., 1, 2, 3..."
+    booking_id_hint: "From your confirmation email"
+    submit_button: "Find Your Booking"
+    recaptcha_notice: "This site is protected by reCAPTCHA and the Google"
+    privacy_policy: "Privacy Policy"
+    terms_of_service: "Terms of Service"
+    recaptcha_apply: "apply"
+    help_title: "Questions?"
+    q1_title: "Can't find your confirmation email?"
+    q1_text: "Check spam. Email is from hello@sunnydr.com. Still can't find it? Contact us."
+    q2_title: "Need to change or cancel?"
+    q2_text: "Contact us 24-48 hours before your tour. Changes depend on availability."
+    q3_title: "Booking not found?"
+    q3_text: "Check for typos in your email. Booking number is just a number. Still stuck? Reach out directly."
+    contact_title: "Need help?"

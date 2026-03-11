@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="<%= I18n.locale %>">
+  <head>
+    <title><%= content_for(:title) || t('meta.default_title') %></title>
+    <meta name="description" content="<%= content_for(:description) || t('meta.default_description') %>">
+    <meta name="robots" content="<%= content_for(:robots) || "index, follow" %>">
+    <link rel="canonical" href="<%= content_for(:canonical) || url_for(locale: I18n.locale, only_path: false) %>">
+    <% I18n.available_locales.each do |locale| %>
+      <link rel="alternate" hreflang="<%= locale %>" href="<%= url_for(locale: locale, only_path: false) %>">
+    <% end %>
+    <link rel="alternate" hreflang="x-default" href="<%= url_for(locale: I18n.default_locale, only_path: false) %>">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <%= yield :head %>
+
+    <%= render 'application/favicon' %>
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_include_tag "application", "data-turbo-track": "reload", type: "module" %>
+    <%= stylesheet_link_tag "marksmith" %>
+  </head>
+
+  <body class="bg-gray-50 flex flex-col min-h-screen">
+    <%= render "layouts/navbar" %>
+    <% if notice %>
+      <div class="bg-green-50 border-l-4 border-green-400 p-4 mx-4 my-4">
+        <div class="flex">
+          <div class="ml-3">
+            <p class="text-sm text-green-700"><%= notice %></p>
+          </div>
+        </div>
+      </div>
+    <% end %>
+
+    <% if alert %>
+      <div class="bg-red-50 border-l-4 border-red-400 p-4 mx-4 my-4">
+        <div class="flex">
+          <div class="ml-3">
+            <p class="text-sm text-red-700"><%= alert %></p>
+          </div>
+        </div>
+      </div>
+    <% end %>
+
+    <main class="flex-grow pt-16">
+      <%= yield %>
+    </main>
+
+    <%= render "layouts/footer" %>
+    <%= render "layouts/whatsapp_button" %>
+    <%= render "layouts/cookie_banner" %>
+  </body>
+</html>

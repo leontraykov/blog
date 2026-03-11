@@ -1,0 +1,20 @@
+<%#
+  Required locals:
+  - features: array of hashes
+    [
+      { emoji: '👥', label: 'Max Group', value: '10 people', color: 'blue' },
+      { emoji: '⏰', label: 'Duration', value: '8 hours', color: 'green' }
+    ]
+%>
+
+<div class="grid <%= local_assigns[:columns] || 'grid-cols-3' %> <%= local_assigns[:gap] || 'md:gap-6 gap-1' %> mb-8">
+  <% features.each do |feature| %>
+    <div class="text-center p-4 bg-gray-50 rounded-xl">
+      <div class="text-<%= feature[:color] %>-600 text-lg md:text-2xl mb-2" role="img" aria-label="<%= feature[:label] %>">
+        <%= feature[:emoji] %>
+      </div>
+      <h3 class="text-sm text-gray-900"><%= feature[:label] %></h3>
+      <p class="text-gray-600 font-semibold text-sm"><%= feature[:value] %></p>
+    </div>
+  <% end %>
+</div>

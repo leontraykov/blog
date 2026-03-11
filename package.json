@@ -1,0 +1,25 @@
+{
+  "name": "app",
+  "private": true,
+  "scripts": {
+    "build": "bun bun.config.js",
+    "build:css": "bunx @tailwindcss/cli -i ./app/assets/stylesheets/application.tailwind.css -o ./app/assets/builds/application.css --minify",
+    "watch:css": "bunx @tailwindcss/cli -i ./app/assets/stylesheets/application.tailwind.css -o ./app/assets/builds/application.css --watch"
+  },
+  "dependencies": {
+    "@avo-hq/marksmith": "^0.4.7",
+    "@github/markdown-toolbar-element": "^2.2.3",
+    "@github/paste-markdown": "^1.5.3",
+    "@hotwired/stimulus": "^3.2.2",
+    "@hotwired/turbo-rails": "^8.0.16",
+    "@rails/actiontext": "^8.0.201",
+    "@rails/request.js": "^0.0.13",
+    "@stimulus-components/dropdown": "^3.0.0",
+    "@tailwindcss/cli": "^4.1.13",
+    "flatpickr": "^4.6.13",
+    "flowbite": "^3.1.2",
+    "sortablejs": "^1.15.6",
+    "tailwindcss": "^4.1.13",
+    "trix": "^2.1.15"
+  }
+}

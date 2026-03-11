@@ -1,0 +1,31 @@
+fr:
+  navbar:
+    services: "Services"
+    check_booking: "Vérifier la réservation"
+    bookings: "Réservations"
+    excursions: "Excursions"
+    cars: "Voitures"
+    apartments: "Appartements"
+    blog: "Blog"
+    contacts: "Contacts"
+    contact: "Contact"
+    admin: "Admin"
+    home: "Accueil"
+    blog: "Blog"
+
+  footer:
+    description: "Opérateur local proposant des excursions à Puerto Plata pour les clients d'hôtels et les passagers de croisières d'Amber Cove et Taino Bay."
+    location_title: "Localisation"
+    social_title: "Contactez-nous"
+    copyright: "Tous droits réservés."
+    developed_by: "Développé par "
+
+  breadcrumbs:
+    home: "Accueil"
+    tours: "Excursions"
+
+  cookie_banner:
+    message: "On a apporté des cookies 🍪 — numériques. Ils retiennent votre langue et améliorent votre expérience. Marché conclu?"
+    accept: "Accepter"
+    decline: "Refuser"
+    privacy_link: "Politique de Confidentialité"

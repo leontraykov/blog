@@ -1,0 +1,329 @@
+fr:
+  hero:
+    title_line1: "Toujours ensoleillée"
+    title_line2: "République Dominicaine"
+    subtitle: "Côte Nord de la République Dominicaine"
+    description: "Sautez des cascades, naviguez dans les Caraïbes, conduisez des buggies sur les sentiers de la jungle au départ de Sosua et Cabarete"
+    explore_tours: "Voir les Excursions"
+    get_in_touch: "Poser une Question"
+
+  why_choose_us:
+    sunny_days: "Jours de Soleil par An"
+    google_rating: "Note Google"
+    top_adventures: "Meilleures Aventures"
+    hotel_pickup: "Prise en Charge à l'Hôtel Incluse"
+
+  seo_content:
+    title: "Excursions à Puerto Plata"
+    intro: "Excursions à Puerto Plata pour les visiteurs séjournant à Sosua, Cabarete ou arrivant au port de croisière Amber Cove. Nous organisons des excursions sur toute la côte nord de la République Dominicaine avec prise en charge pratique à l'hôtel."
+    details: "Sautez les Cascades de Damajagua, montez à cheval le long de la plage, faites de la tyrolienne à travers les forêts de montagne, naviguez en catamaran, affrétez des bateaux de pêche en haute mer ou conduisez des buggies tout-terrain. Petits groupes, points de rencontre clairs et prise en charge fiable depuis les hôtels et ports de croisière."
+    coverage_title: "Zones de Prise en Charge"
+    location_1: "Sosua & Cabarete"
+    location_2: "Playa Dorada & Cofresi"
+    location_3: "Ports de Croisière Amber Cove & Taino Bay"
+    location_4: "Hôtels de Puerto Plata"
+    feature_1: "Note Google 5.0"
+    feature_2: "Prise en charge à l'hôtel incluse"
+    feature_3: "Adapté aux passagers de croisière"
+
+  google_reviews:
+    rating: "5.0 sur Google"
+    title: "Avis des Clients"
+    review_1: "Excellente journée dans l'ensemble. Le guide a tout expliqué clairement et le programme était bien organisé."
+    review_2: "Très bon rapport qualité-prix. Équipe sympathique et prise en charge sans problème à notre hôtel."
+    review_3: "Ponctuel, professionnel et facile à contacter. Je réserverais à nouveau."
+    country_us: "États-Unis"
+    country_canada: "Canada"
+    country_france: "France"
+    read_more: "Lire tous les avis sur Google Maps"
+
+  home_tours:
+    title: "Excursions Populaires à Puerto Plata"
+    subtitle: "Ce que nos clients préfèrent"
+    view_all: "Voir Toutes les Excursions"
+    no_tours: "Aucune excursion disponible pour le moment."
+
+  blog_section:
+    label: "Du Blog"
+    title: "Derniers Articles"
+    view_all: "Voir Tout"
+    view_all_articles: "Voir Tous les Articles"
+    min_read: "min de lecture"
+    read_also: "Lire aussi"
+    cta_title: "Prêt pour l'Aventure?"
+    cta_description: "Réservez l'excursion de vos rêves et créez des souvenirs inoubliables en République Dominicaine!"
+    cta_button_text: "Voir Tous les Tours"
+    views: "vues"
+    min_short: "min"
+    share_article: "Partager cet article"
+    email_button: "E-mail"
+    email_body_prefix: "Découvrez cet article:"
+    back_to_articles: "Retour à tous les articles"
+
+  blog_index:
+    title: "Blog Voyage"
+    subtitle: "Récits et guides de la côte nord de la République Dominicaine"
+    featured: "⭐ À la Une"
+    recent_articles: "Derniers Articles"
+    min_read: "min de lecture"
+    min: "min"
+    views: "vues"
+    no_articles_title: "Bientôt Disponible"
+    no_articles_text: "Nouveaux articles et guides en préparation."
+
+  tours_index:
+    title: "Toutes les Excursions"
+    description: "Parcourez notre catalogue complet d'excursions. Départs de Sosua, Cabarete et du port de croisière Amber Cove. Prise en charge à l'hôtel incluse, guides professionnels."
+    count: "Aventures Disponibles"
+    free_pickup: "Prise en Charge Gratuite"
+    rating: "Note"
+    no_tours_title: "Aucune Excursion Disponible"
+    no_tours_text: "Nouvelles aventures bientôt. Revenez plus tard !"
+
+  tour_card:
+    default_category: "Aventure"
+    max_participants: "Max %{count}"
+    per_person: "par personne"
+    book_now: "Réserver"
+
+  tours_show:
+    book_this_tour: "Réserver"
+    island_paradise: "Paradis insulaire"
+    default_category: "Aventure"
+
+  tour_cross_sell:
+    title: "Vous aimerez aussi"
+    price_per_person: "$%{price} par personne"
+
+  tour_features:
+    max_group: "Groupe Max"
+    people_count: "%{count} personnes"
+    duration: "Durée"
+    price: "Prix"
+    price_value: "$%{price} par personne"
+    whats_included: "Inclus"
+
+  booking_form:
+    title: "Réservation"
+    subtitle: "Réservez votre place"
+    errors:
+      title: "Corriger les erreurs:"
+    fields:
+      guest_name: "Nom"
+      guest_phone: "Téléphone"
+      guest_email: "Email"
+      tour_date: "Date"
+      adults: "Adultes"
+      children: "Enfants"
+      pickup_point: "Lieu de prise en charge"
+      notes: "Demandes"
+    placeholders:
+      guest_name: "Votre nom complet"
+      guest_phone: "+1 (849) 123-4567"
+      guest_email: "votre@email.fr"
+      tour_date: "Sélectionner date"
+      pickup_point: "Hôtel ou adresse"
+      notes: "Demandes spéciales ou régime"
+    hints:
+      tour_date: "Dates disponibles uniquement"
+    pricing:
+      adults: "Adultes"
+      children: "Enfants"
+      total: "Total"
+    submit: "Réserver"
+    recaptcha:
+      text: "Protégé par reCAPTCHA et Google"
+      privacy: "Confidentialité"
+      and: "et"
+      terms: "Conditions"
+      apply: "s'appliquent."
+
+  cars_index:
+    title: "Location de Voiture en République Dominicaine"
+    subtitle: "Choisissez parmi notre sélection de voitures de location de qualité. Explorez la République Dominicaine à votre rythme avec des prix compétitifs et un excellent service."
+    no_cars_title: "Aucune Voiture Disponible"
+    no_cars_text: "Revenez bientôt pour nos options de location de voiture !"
+    intro_text: "Explorez la République dominicaine à votre rythme avec une voiture de location fiable. Nous proposons des véhicules bien entretenus avec boîte automatique, climatisation et assurance incluse. Récupérez à Sosúa ou Puerto Plata et parcourez la magnifique côte nord — plages cachées, villages de montagne, tout est à proximité. Citadine compacte ou SUV pour l'aventure, nous avons le véhicule idéal pour votre séjour."
+
+  apartments_index:
+    title: "Locations de Vacances en République Dominicaine"
+    subtitle: "Réservez des appartements confortables et locations de vacances en République Dominicaine. Propriétés en bord de mer avec vues magnifiques et emplacements exceptionnels."
+    no_apartments_title: "Aucun Appartement Disponible"
+    no_apartments_text: "Revenez bientôt pour nos options de location de vacances!"
+    intro_text: "Trouvez votre logement idéal sur la côte nord de la République dominicaine. Nos appartements et villas à Sosúa et Puerto Plata offrent confort, intimité et vue sur l'océan à des prix justes. Des studios cosy pour les couples aux grands appartements pour les familles — tous équipés du Wi-Fi, de la climatisation et d'une cuisine. Vivez comme un local, à quelques pas de la plage."
+
+  contact:
+    title: "Contact"
+    about_title: "À propos de "
+    about_text: "Opérateur local basé à Puerto Plata. Nous organisons des excursions sur toute la côte nord avec prise en charge depuis Sosua, Cabarete et les ports de croisière."
+    schedule: "Ouvert 24h/24 7j/7"
+    small_groups_title: "Petits Groupes"
+    small_groups_text: "Excursions personnalisées, jamais surpeuplées"
+    support_title: "Toujours Disponible"
+    support_text: "Téléphone, WhatsApp, email à tout moment"
+    price_title: "Prix Transparents"
+    price_text: "Pas de frais cachés, payez ce que vous voyez"
+    safe_title: "Sûr & Assuré"
+    safe_text: "Assurance et protocoles de sécurité inclus"
+    faq_title: "Questions Fréquentes"
+    faq_q1: "Combien de temps à l'avance dois-je réserver ?"
+    faq_a1: "Nous recommandons 5-7 jours à l'avance, au minimum 48 heures. La haute saison (déc-avr) se remplit plus rapidement. Réservations le jour même parfois possibles."
+    faq_q2: "Assurez-vous la prise en charge à l'hôtel ?"
+    faq_a2: "Oui, prise en charge gratuite depuis les hôtels de Puerto Plata, Sosua, Cabarete. Indiquez-nous simplement votre hôtel lors de la réservation."
+    faq_q3: "Quelles langues parlent les guides ?"
+    faq_a3: "Anglais et espagnol. Autres langues (français, allemand, russe) disponibles sur demande préalable."
+    faq_q4: "Les enfants sont-ils les bienvenus ?"
+    faq_a4: "Oui, la plupart des excursions sont adaptées aux familles avec tarifs spéciaux pour enfants. Certaines activités ont des restrictions d'âge."
+
+  booking:
+    received:
+      title: "Réservation Reçue ✨"
+      subtitle: "Nous examinons votre demande et la confirmerons sous peu."
+      booking_number: "Réservation n°"
+
+      your_experience: "Votre Expérience"
+      view_details: "Voir les détails"
+
+      date: "Date"
+      duration: "Durée"
+      group_size: "Taille du Groupe"
+      participants: "Participants"
+      category: "Catégorie"
+      default_category: "Aventure"
+      price_per_adult: "Prix / Adulte"
+
+      up_to_guests:
+        one: "Jusqu'à %{count} personne"
+        other: "Jusqu'à %{count} personnes"
+
+      adults:
+        one: "%{count} Adulte"
+        other: "%{count} Adultes"
+
+      children:
+        one: "%{count} Enfant"
+        other: "%{count} Enfants"
+
+      guest_information: "Informations sur les Participants"
+      name: "Nom"
+      email: "Email"
+      phone: "Téléphone"
+      special_requests: "Demandes Spéciales"
+
+      total_paid: "Total Payé"
+      status: "Statut"
+
+      next_steps_title: "Prochaines Étapes"
+      step1: "Vous recevrez un email de confirmation dans les 15 minutes."
+      step2: "Notre responsable vous contactera dans les 24 heures."
+      step3: "Préparez-vous pour une expérience inoubliable 🌴"
+
+      explore_more: "Découvrir Plus d'Expériences"
+      contact_support: "Contacter le Support"
+
+    statuses:
+      pending: "En Attente de Confirmation"
+      confirmed: "Confirmée"
+      cancelled: "Annulée"
+      completed: "Terminée"
+
+  booking_status:
+    search_another: "Rechercher Une Autre Réservation"
+    found_title: "Réservation Trouvée!"
+    confirmation_number: "Confirmation #"
+    
+    status_pending_title: "Votre réservation est en attente de confirmation"
+    status_confirmed_title: "Votre réservation est confirmée!"
+    status_cancelled_title: "Votre réservation a été annulée"
+    
+    status_pending_description: "Nous vous contacterons dans les 24 heures pour confirmer tous les détails."
+    status_confirmed_description: "Préparez-vous pour une expérience incroyable! Les détails finaux seront envoyés plus près de la date."
+    status_cancelled_description: "Si vous avez des questions concernant l'annulation, contactez-nous."
+    
+    bookable_types:
+      tour: "Tour"
+      car: "Voiture"
+      apartment: "Appartement"
+    
+    details: "Détails"
+    default_category: "Aventure"
+    your_booking_details: "Détails de Votre Réservation"
+    
+    fields:
+      duration: "Durée"
+      category: "Catégorie"
+      model_year: "Modèle / Année"
+      seats: "Sièges"
+      transmission: "Transmission"
+      fuel_type: "Type de Carburant"
+      bedrooms: "Chambres"
+      bathrooms: "Salles de Bain"
+      max_guests: "Invités Max"
+      address: "Adresse"
+      guest_name: "Nom de l'Invité"
+      email: "E-mail"
+      phone: "Téléphone"
+      pickup_location: "Lieu de Prise en Charge"
+      return_location: "Lieu de Retour"
+      tour_date: "Date du Tour"
+      participants: "Participants"
+      pickup_date: "Date de Prise en Charge"
+      return_date: "Date de Retour"
+      rental_duration: "Durée de Location"
+      checkin: "Arrivée"
+      checkout: "Départ"
+      guests: "Invités"
+      nights: "Nuits"
+      special_requests: "Demandes Spéciales"
+    
+    adults_count:
+      one: "%{count} Adulte"
+      other: "%{count} Adultes"
+    children_count:
+      one: "%{count} Enfant"
+      other: "%{count} Enfants"
+    days_count:
+      one: "%{count} jour"
+      other: "%{count} jours"
+    guests_count:
+      one: "%{count} Invité"
+      other: "%{count} Invités"
+    nights_count:
+      one: "%{count} nuit"
+      other: "%{count} nuits"
+    day:
+      one: "jour"
+      other: "jours"
+    night:
+      one: "nuit"
+      other: "nuits"
+    
+    at: "à"
+    total_amount: "Montant Total"
+    paid: "Payé"
+    security_deposit: "Dépôt de Garantie (remboursable)"
+    questions: "Questions sur votre réservation?"
+
+    page_title: "Vérifier Votre Réservation"
+    page_subtitle: "Entrez votre email et numéro de réservation pour voir votre réservation"
+    find_info_title: "Où trouver votre numéro de réservation"
+    find_info_text: "Après la réservation, vous avez reçu un email de confirmation avec votre numéro de réservation (comme 1, 2, 3...). Utilisez ce numéro et votre email pour vérifier les détails de l'excursion, le statut du paiement et le point de rencontre."
+    email_label: "Adresse Email"
+    email_placeholder: "Entrez l'email utilisé pour la réservation"
+    email_hint: "Même email que lors de la réservation"
+    booking_id_label: "Numéro de Réservation"
+    booking_id_placeholder: "ex : 1, 2, 3..."
+    booking_id_hint: "De votre email de confirmation"
+    submit_button: "Trouver Votre Réservation"
+    recaptcha_notice: "Ce site est protégé par reCAPTCHA et"
+    privacy_policy: "la Politique de Confidentialité"
+    terms_of_service: "les Conditions d'Utilisation"
+    recaptcha_apply: "de Google s'appliquent"
+    help_title: "Questions ?"
+    q1_title: "Vous ne trouvez pas votre email de confirmation ?"
+    q1_text: "Vérifiez les spams. L'email provient de hello@sunnydr.com. Toujours introuvable ? Contactez-nous."
+    q2_title: "Besoin de modifier ou annuler ?"
+    q2_text: "Contactez-nous 24-48 heures avant votre excursion. Les modifications dépendent de la disponibilité."
+    q3_title: "Réservation introuvable ?"
+    q3_text: "Vérifiez les fautes de frappe dans votre email. Le numéro de réservation est juste un chiffre. Toujours bloqué ? Contactez-nous directement."
+    contact_title: "Besoin d'aide ?"

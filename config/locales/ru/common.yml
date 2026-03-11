@@ -1,0 +1,31 @@
+ru:
+  navbar:
+    services: "Услуги"
+    check_booking: "Проверить бронь"
+    bookings: "Бронь"
+    excursions: "Экскурсии"
+    cars: "Авто"
+    apartments: "Жильё"
+    blog: "Блог"
+    contacts: "Контакты"
+    contact: "Контакт"
+    admin: "Админ"
+    home: "Главная"
+    blog: "Блог"
+
+  footer:
+    description: "Организуем экскурсии в Пуэрто Плата, Сосуа и Кабарете. Работаем с гостями отелей и пассажирами круизных лайнеров."
+    location_title: "Где мы находимся"
+    social_title: "Мы на связи"
+    copyright: "Все права защищены."
+    developed_by: "Разработка - "
+
+  breadcrumbs:
+    home: "Главная"
+    tours: "Туры"
+
+  cookie_banner:
+    message: "Мы принесли печеньки 🍪 — цифровые. Запоминают ваш язык и делают сайт удобнее. По рукам?"
+    accept: "Принять"
+    decline: "Отклонить"
+    privacy_link: "Политика конфиденциальности"

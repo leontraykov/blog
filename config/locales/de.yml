@@ -1,0 +1,59 @@
+de:
+  time:
+    formats:
+      default: "%a, %d. %b %Y %H:%M:%S"
+      short: "%d. %b %H:%M"
+      long: "%d. %B %Y %H:%M"
+      time: "%H:%M"
+  date:
+    formats:
+      default: "%Y-%m-%d"
+      short: "%d. %b"
+      long: "%d. %B %Y"
+    month_names:
+      -
+      - Januar
+      - Februar
+      - März
+      - April
+      - Mai
+      - Juni
+      - Juli
+      - August
+      - September
+      - Oktober
+      - November
+      - Dezember
+    abbr_month_names:
+      -
+      - Jan
+      - Feb
+      - Mär
+      - Apr
+      - Mai
+      - Jun
+      - Jul
+      - Aug
+      - Sep
+      - Okt
+      - Nov
+      - Dez
+    day_names:
+      - Sonntag
+      - Montag
+      - Dienstag
+      - Mittwoch
+      - Donnerstag
+      - Freitag
+      - Samstag
+    abbr_day_names:
+      - So
+      - Mo
+      - Di
+      - Mi
+      - Do
+      - Fr
+      - Sa
+
+  articles:
+    not_found: "Artikel nicht gefunden"

@@ -1,0 +1,16 @@
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      <% breadcrumbs.each_with_index do |crumb, index| %>
+        {
+          "@type": "ListItem",
+          "position": <%= index + 1 %>,
+          "name": "<%= j crumb[:name] %>",
+          "item": "<%= crumb[:url] %>"
+        }<%= ',' unless index == breadcrumbs.length - 1 %>
+      <% end %>
+    ]
+  }
+</script>

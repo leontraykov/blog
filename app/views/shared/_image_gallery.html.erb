@@ -1,0 +1,76 @@
+<%
+  # Нормализуем входные данные в массив attachments/blobs
+  images_collection =
+    if images.respond_to?(:attached?)
+      # has_many_attached relation
+      images.attached? ? images.to_a : []
+    elsif images.respond_to?(:each)
+      images.to_a
+    else
+      []
+    end
+%>
+
+<% if images_collection.any? %>
+  <div
+    data-controller="lightbox"
+    data-lightbox-images-value="<%= images_collection.map { |img| url_for(img) }.to_json %>"
+    data-action="keydown@window->lightbox#handleKeydown">
+
+    <!-- MAIN SLIDER -->
+    <div class="swiper mainSwiper mb-4">
+      <div class="swiper-wrapper">
+        <% images_collection.each_with_index do |image, index| %>
+          <div class="swiper-slide">
+            <div class="<%= local_assigns[:main_container_class] || 'main-image-container' %> <%= local_assigns[:aspect_ratio_class] %>">
+              <%= image_tag image.variant(:normal),
+                    class: local_assigns[:main_image_class] || "main-image",
+                    data: {
+                      index: index,
+                      action: "click->lightbox#open"
+                    },
+                    alt: "#{item_title} - Photo #{index + 1}" %>
+            </div>
+          </div>
+        <% end %>
+      </div>
+
+      <% show_nav = local_assigns.key?(:show_navigation) ? local_assigns[:show_navigation] : images_collection.size > 1 %>
+      <% if show_nav %>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      <% end %>
+    </div>
+
+    <!-- THUMBNAILS -->
+    <% if images_collection.size > 1 %>
+      <div class="swiper thumbsSwiper swiper-thumbs">
+        <div class="swiper-wrapper">
+          <% images_collection.each_with_index do |image, index| %>
+            <div class="swiper-slide">
+              <%= image_tag image.variant(:thumb),
+                    class: "thumb-image cursor-pointer",
+                    data: { index: index },
+                    alt: "#{item_title} thumbnail #{index + 1}" %>
+            </div>
+          <% end %>
+        </div>
+      </div>
+    <% end %>
+
+    <%= render 'shared/lightbox', images_count: images_collection.size %>
+  </div>
+
+<% else %>
+  <!-- FALLBACK -->
+  <div class="<%= local_assigns[:main_container_class] || 'main-image-container' %>
+              <%= local_assigns[:aspect_ratio_class] %>
+              <%= local_assigns[:fallback_bg_class] || 'bg-gradient-to-br from-blue-600 to-teal-600' %>
+              flex items-center justify-center">
+    <span class="text-white text-8xl"
+          role="img"
+          aria-label="<%= local_assigns[:fallback_aria_label] || 'Island paradise' %>">
+      <%= local_assigns[:fallback_emoji] || '🏝️' %>
+    </span>
+  </div>
+<% end %>

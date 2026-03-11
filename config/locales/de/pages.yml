@@ -1,0 +1,329 @@
+de:
+  hero:
+    title_line1: "Immer sonnig in"
+    title_line2: "Dominikana"
+    subtitle: "Nordküste der Dominikanischen Republik"
+    description: "Springen Sie Wasserfälle hinunter, segeln Sie durchs Karibische Meer, rasen Sie mit Buggys durch den Dschungel ab Sosúa und Cabarete"
+    explore_tours: "Touren ansehen"
+    get_in_touch: "Anfrage senden"
+
+  why_choose_us:
+    sunny_days: "Sonnentage pro Jahr"
+    google_rating: "Google-Bewertung"
+    top_adventures: "Beliebte Ausflüge"
+    hotel_pickup: "Hotelabholung inklusive"
+
+  seo_content:
+    title: "Puerto Plata Touren und Ausflüge"
+    intro: "Ausflüge in Puerto Plata für Gäste in Sosúa, Cabarete oder am Kreuzfahrthafen Amber Cove. Touren an der Nordküste der Dominikanischen Republik mit Abholung vom Hotel oder Hafen."
+    details: "Springen Sie die Wasserfälle von Damajagua hinunter, reiten Sie am Strand, fliegen Sie per Zipline durch Bergwälder, segeln Sie auf Katamaranen, angeln Sie auf hoher See oder fahren Sie Offroad-Buggys. Kleine Gruppen, klare Treffpunkte und zuverlässiger Transfer von Hotels und Kreuzfahrthäfen."
+    coverage_title: "Abholgebiete"
+    location_1: "Sosúa & Cabarete"
+    location_2: "Playa Dorada & Cofresí"
+    location_3: "Amber Cove & Taino Bay"
+    location_4: "Hotels in Puerto Plata"
+    feature_1: "5,0 Bewertung bei Google"
+    feature_2: "Hotelabholung inklusive"
+    feature_3: "Geeignet für Kreuzfahrtpassagiere"
+
+  google_reviews:
+    rating: "5,0 bei Google"
+    title: "Gästebewertungen"
+    review_1: "Sehr gut organisiert und pünktliche Abholung. Der Guide hat alles verständlich erklärt."
+    review_2: "Gutes Preis-Leistungs-Verhältnis und freundliches Team. Die Buchung war unkompliziert."
+    review_3: "Professioneller Ablauf und zuverlässiger Service. Würden wieder buchen."
+    country_us: "USA"
+    country_canada: "Kanada"
+    country_france: "Frankreich"
+    read_more: "Alle Bewertungen auf Google Maps lesen"
+
+  home_tours:
+    title: "Beliebte Touren in Puerto Plata"
+    subtitle: "Was unsere Gäste am liebsten buchen"
+    view_all: "Alle Touren ansehen"
+    no_tours: "Zurzeit sind keine Touren verfügbar."
+
+  blog_section:
+    label: "Aus dem Blog"
+    title: "Neueste Beiträge"
+    view_all: "Alle ansehen"
+    view_all_articles: "Alle Beiträge ansehen"
+    min_read: "Min. Lesezeit"
+    read_also: "Lies auch"
+    cta_title: "Bereit für ein Abenteuer?"
+    cta_description: "Buchen Sie Ihren Traumausflug und schaffen Sie unvergessliche Erinnerungen in der Dominikanischen Republik!"
+    cta_button_text: "Alle Touren ansehen"
+    views: "Aufrufe"
+    min_short: "Min"
+    share_article: "Diesen Artikel teilen"
+    email_button: "E-Mail"
+    email_body_prefix: "Schauen Sie sich diesen Artikel an:"
+    back_to_articles: "Zurück zu allen Artikeln"
+
+  blog_index:
+    title: "Reiseblog"
+    subtitle: "Geschichten und Reiseführer von der Nordküste der Dominikanischen Republik"
+    featured: "⭐ Empfohlen"
+    recent_articles: "Neueste Beiträge"
+    min_read: "Min. Lesezeit"
+    min: "Min"
+    views: "Aufrufe"
+    no_articles_title: "Bald verfügbar"
+    no_articles_text: "Neue Beiträge und Guides folgen bald."
+
+  tours_index:
+    title: "Alle Touren & Ausflüge"
+    description: "Vollständiger Katalog von Touren und Ausflügen mit Abfahrt von Sosúa, Cabarete und dem Kreuzfahrthafen Amber Cove. Hotelabholung inklusive, professionelle Guides."
+    count: "Ausflüge verfügbar"
+    free_pickup: "Hotelabholung inklusive"
+    rating: "Bewertung"
+    no_tours_title: "Noch keine Touren"
+    no_tours_text: "Neue Abenteuer folgen bald. Schauen Sie später vorbei!"
+
+  tour_card:
+    default_category: "Abenteuer"
+    max_participants: "Max %{count}"
+    per_person: "pro Person"
+    book_now: "Buchen"
+
+  tours_show:
+    book_this_tour: "Buchen"
+    island_paradise: "Inselparadies"
+    default_category: "Abenteuer"
+
+  tour_cross_sell:
+    title: "Könnte Ihnen gefallen"
+    price_per_person: "$%{price} pro Person"
+
+  tour_features:
+    max_group: "Max Gruppe"
+    people_count: "%{count} Personen"
+    duration: "Dauer"
+    price: "Preis"
+    price_value: "$%{price} pro Person"
+    whats_included: "Inklusive"
+
+  booking_form:
+    title: "Buchung"
+    subtitle: "Jetzt Platz reservieren"
+    errors:
+      title: "Fehler beheben:"
+    fields:
+      guest_name: "Name"
+      guest_phone: "Telefon"
+      guest_email: "Email"
+      tour_date: "Datum"
+      adults: "Erwachsene"
+      children: "Kinder"
+      pickup_point: "Abholort"
+      notes: "Wünsche"
+    placeholders:
+      guest_name: "Ihr vollständiger Name"
+      guest_phone: "+1 (849) 123-4567"
+      guest_email: "ihre@email.de"
+      tour_date: "Datum wählen"
+      pickup_point: "Hotel oder Adresse"
+      notes: "Wünsche oder Diät"
+    hints:
+      tour_date: "Nur verfügbare Termine"
+    pricing:
+      adults: "Erwachsene"
+      children: "Kinder"
+      total: "Gesamt"
+    submit: "Buchen"
+    recaptcha:
+      text: "Geschützt durch reCAPTCHA und Google"
+      privacy: "Datenschutz"
+      and: "und"
+      terms: "Bedingungen"
+      apply: "gelten."
+
+  cars_index:
+    title: "Mietwagen in der Dominikanischen Republik"
+    subtitle: "Wählen Sie aus unserem Angebot an hochwertigen Mietwagen. Erkunden Sie die Dominikanische Republik in Ihrem eigenen Tempo mit günstigen Preisen und ausgezeichnetem Service."
+    no_cars_title: "Noch keine Autos verfügbar"
+    no_cars_text: "Schauen Sie bald wieder vorbei für unsere Mietwagenoptionen!"
+    intro_text: "Entdecken Sie die Dominikanische Republik in Ihrem eigenen Tempo mit einem zuverlässigen Mietwagen. Wir bieten gepflegte Fahrzeuge mit Automatikgetriebe, Klimaanlage und Versicherung inklusive. Abholung in Sosúa oder Puerto Plata — fahren Sie entlang der atemberaubenden Nordküste zu versteckten Stränden und Bergdörfern. Ob Kompaktwagen für die Stadt oder SUV für Abenteuer, wir haben das passende Fahrzeug für Ihren Aufenthalt."
+
+  apartments_index:
+    title: "Ferienwohnungen in der Dominikanischen Republik"
+    subtitle: "Buchen Sie komfortable Apartments und Ferienwohnungen in der Dominikanischen Republik. Strandnahe Objekte mit atemberaubenden Ausblicken und tollen Lagen."
+    no_apartments_title: "Noch keine Apartments verfügbar"
+    no_apartments_text: "Schauen Sie bald wieder vorbei für unsere Ferienunterkunft-Optionen!"
+    intro_text: "Finden Sie Ihre perfekte Unterkunft an der Nordküste der Dominikanischen Republik. Unsere Apartments und Villen in Sosúa und Puerto Plata bieten Komfort, Privatsphäre und Meerblick zu fairen Preisen. Von gemütlichen Studios für Paare bis zu geräumigen Mehrzimmerwohnungen für Familien — alle mit WLAN, Klimaanlage und Küche ausgestattet. Wohnen Sie wie Einheimische, nur wenige Schritte vom Strand entfernt."
+
+  contact:
+    title: "Kontakt"
+    about_title: "Über "
+    about_text: "Lokaler Reiseveranstalter in Puerto Plata. Wir organisieren Touren entlang der Nordküste mit Abholung von Sosúa, Cabarete und Kreuzfahrthäfen."
+    schedule: "Geöffnet 24/7"
+    small_groups_title: "Kleine Gruppen"
+    small_groups_text: "Persönliche Touren, nie überfüllt"
+    support_title: "Immer Erreichbar"
+    support_text: "Telefon, WhatsApp, E-Mail jederzeit"
+    price_title: "Klare Preise"
+    price_text: "Keine versteckten Gebühren, zahlen Sie was Sie sehen"
+    safe_title: "Sicher & Versichert"
+    safe_text: "Versicherung und Sicherheitsprotokolle inklusive"
+    faq_title: "Häufige Fragen"
+    faq_q1: "Wie weit im Voraus buchen?"
+    faq_a1: "Wir empfehlen 5-7 Tage vorher, mindestens 48 Stunden. Hochsaison (Dez-Apr) füllt sich schneller. Buchungen am selben Tag manchmal möglich."
+    faq_q2: "Bieten Sie Hotelabholung?"
+    faq_a2: "Ja, kostenlose Abholung von Hotels in Puerto Plata, Sosúa, Cabarete. Nennen Sie uns einfach Ihr Hotel bei der Buchung."
+    faq_q3: "Welche Sprachen sprechen die Guides?"
+    faq_a3: "Englisch und Spanisch. Andere Sprachen (Französisch, Deutsch, Russisch) nach Voranmeldung verfügbar."
+    faq_q4: "Sind Kinder willkommen?"
+    faq_a4: "Ja, die meisten Touren sind familienfreundlich mit Sonderpreisen für Kinder. Einige Aktivitäten haben Altersbeschränkungen."
+
+  booking:
+    received:
+      title: "Buchung eingegangen ✨"
+      subtitle: "Wir prüfen Ihre Anfrage und bestätigen sie in Kürze."
+      booking_number: "Buchung #"
+
+      your_experience: "Ihr Erlebnis"
+      view_details: "Details anzeigen"
+
+      date: "Datum"
+      duration: "Dauer"
+      group_size: "Gruppengröße"
+      participants: "Teilnehmer"
+      category: "Kategorie"
+      default_category: "Abenteuer"
+      price_per_adult: "Preis / Erwachsener"
+
+      up_to_guests:
+        one: "Bis zu %{count} Gast"
+        other: "Bis zu %{count} Gäste"
+
+      adults:
+        one: "%{count} Erwachsener"
+        other: "%{count} Erwachsene"
+
+      children:
+        one: "%{count} Kind"
+        other: "%{count} Kinder"
+
+      guest_information: "Gästeinformationen"
+      name: "Name"
+      email: "E-Mail"
+      phone: "Telefon"
+      special_requests: "Besondere Wünsche"
+
+      total_paid: "Gesamtbetrag"
+      status: "Status"
+
+      next_steps_title: "Wie geht es weiter"
+      step1: "Sie erhalten innerhalb von 15 Minuten eine Bestätigungs-E-Mail."
+      step2: "Unser Manager kontaktiert Sie innerhalb von 24 Stunden."
+      step3: "Bereiten Sie sich auf ein unvergessliches Erlebnis vor 🌴"
+
+      explore_more: "Weitere Erlebnisse entdecken"
+      contact_support: "Support kontaktieren"
+
+    statuses:
+      pending: "Bestätigung ausstehend"
+      confirmed: "Bestätigt"
+      cancelled: "Storniert"
+      completed: "Abgeschlossen"
+
+  booking_status:
+    search_another: "Andere Buchung Suchen"
+    found_title: "Buchung Gefunden!"
+    confirmation_number: "Bestätigung #"
+    
+    status_pending_title: "Ihre Buchung wartet auf Bestätigung"
+    status_confirmed_title: "Ihre Buchung ist bestätigt!"
+    status_cancelled_title: "Ihre Buchung wurde storniert"
+    
+    status_pending_description: "Wir werden Sie innerhalb von 24 Stunden kontaktieren, um alle Details zu bestätigen."
+    status_confirmed_description: "Bereiten Sie sich auf ein tolles Erlebnis vor! Die endgültigen Details werden näher am Datum gesendet."
+    status_cancelled_description: "Bei Fragen zur Stornierung kontaktieren Sie uns bitte."
+    
+    bookable_types:
+      tour: "Tour"
+      car: "Auto"
+      apartment: "Wohnung"
+    
+    details: "Details"
+    default_category: "Abenteuer"
+    your_booking_details: "Ihre Buchungsdetails"
+    
+    fields:
+      duration: "Dauer"
+      category: "Kategorie"
+      model_year: "Modell / Jahr"
+      seats: "Sitze"
+      transmission: "Getriebe"
+      fuel_type: "Kraftstoffart"
+      bedrooms: "Schlafzimmer"
+      bathrooms: "Badezimmer"
+      max_guests: "Max. Gäste"
+      address: "Adresse"
+      guest_name: "Gastname"
+      email: "E-Mail"
+      phone: "Telefon"
+      pickup_location: "Abholort"
+      return_location: "Rückgabeort"
+      tour_date: "Tour-Datum"
+      participants: "Teilnehmer"
+      pickup_date: "Abholdatum"
+      return_date: "Rückgabedatum"
+      rental_duration: "Mietdauer"
+      checkin: "Check-in"
+      checkout: "Check-out"
+      guests: "Gäste"
+      nights: "Nächte"
+      special_requests: "Sonderwünsche"
+    
+    adults_count:
+      one: "%{count} Erwachsener"
+      other: "%{count} Erwachsene"
+    children_count:
+      one: "%{count} Kind"
+      other: "%{count} Kinder"
+    days_count:
+      one: "%{count} Tag"
+      other: "%{count} Tage"
+    guests_count:
+      one: "%{count} Gast"
+      other: "%{count} Gäste"
+    nights_count:
+      one: "%{count} Nacht"
+      other: "%{count} Nächte"
+    day:
+      one: "Tag"
+      other: "Tage"
+    night:
+      one: "Nacht"
+      other: "Nächte"
+    
+    at: "um"
+    total_amount: "Gesamtbetrag"
+    paid: "Bezahlt"
+    security_deposit: "Kaution (erstattungsfähig)"
+    questions: "Fragen zu Ihrer Buchung?"
+
+    page_title: "Buchung prüfen"
+    page_subtitle: "Geben Sie Ihre E-Mail und Buchungsnummer ein, um Details zu sehen"
+    find_info_title: "Wo Sie Ihre Buchungsnummer finden"
+    find_info_text: "Nach der Buchung haben Sie eine E-Mail mit Ihrer Buchungsnummer erhalten (wie 1, 2, 3...). Nutzen Sie diese Nummer und Ihre E-Mail, um Tourdetails, Zahlungsstatus und Treffpunkt zu sehen."
+    email_label: "E-Mail"
+    email_placeholder: "Bei Buchung verwendete E-Mail"
+    email_hint: "Dieselbe E-Mail wie bei der Buchung"
+    booking_id_label: "Buchungsnummer"
+    booking_id_placeholder: "z.B. 1, 2, 3..."
+    booking_id_hint: "Aus Ihrer Bestätigungs-E-Mail"
+    submit_button: "Buchung finden"
+    recaptcha_notice: "Diese Seite ist durch reCAPTCHA geschützt und es gelten die"
+    privacy_policy: "Datenschutzerklärung"
+    terms_of_service: "Nutzungsbedingungen"
+    recaptcha_apply: "von Google"
+    help_title: "Fragen?"
+    q1_title: "Bestätigungs-E-Mail nicht gefunden?"
+    q1_text: "Prüfen Sie Spam. E-Mail ist von hello@sunnydr.com. Immer noch nichts? Kontaktieren Sie uns."
+    q2_title: "Ändern oder stornieren?"
+    q2_text: "Kontaktieren Sie uns 24-48 Stunden vor der Tour. Änderungen je nach Verfügbarkeit."
+    q3_title: "Buchung nicht gefunden?"
+    q3_text: "Prüfen Sie Ihre E-Mail auf Tippfehler. Buchungsnummer ist nur eine Zahl. Klappt nicht? Schreiben Sie uns direkt."
+    contact_title: "Brauchen Sie Hilfe?"

@@ -1,0 +1,76 @@
+en:
+  privacy_policy:
+    title: "Privacy Policy"
+    last_updated: "Last updated: February 18, 2026"
+    intro: "SunnyDR.com (\"we\", \"our\", \"us\") operates as an independent travel agency and intermediary connecting travelers with local tour operators, transportation providers, and accommodation owners in the Dominican Republic. This Privacy Policy explains how we collect, use, and protect your personal information."
+
+    sections:
+      intermediary:
+        title: "1. Important Notice — We Are an Intermediary"
+        body: "SunnyDR.com acts as an agent and intermediary only. We facilitate bookings and connect clients with independent service providers (tour operators, car rental companies, accommodation owners). We are not the direct provider of tours, transportation, or accommodation services. The final service is delivered by third-party operators, and their own terms and conditions apply. SunnyDR.com assumes no liability for the actions, omissions, or quality of services provided by third-party operators."
+
+      data_collected:
+        title: "2. Information We Collect"
+        body: "When you submit a booking or inquiry form on our website, we collect the following personal information:"
+        items:
+          - "Full name"
+          - "Phone number"
+          - "Email address"
+          - "Details of the requested service (tour, vehicle, accommodation, dates, number of guests)"
+        additional: "We also automatically collect technical data when you visit our site, including your IP address, browser type, pages visited, and time spent on the site. This data is collected through cookies and analytics tools."
+
+      use_of_data:
+        title: "3. How We Use Your Information"
+        body: "We use your personal information to:"
+        items:
+          - "Process and confirm your booking request"
+          - "Contact you regarding your inquiry"
+          - "Transfer your details to the relevant service provider to fulfill your booking"
+          - "Send booking confirmations and relevant travel information"
+          - "Improve our website and services"
+
+      cookies:
+        title: "4. Cookies and Google AdSense"
+        body: "Our website uses cookies — small text files stored on your device — to improve user experience and display advertising. Specifically:"
+        items:
+          - "Google AdSense: We use Google AdSense to display advertisements. Google uses cookies (including the DoubleClick cookie) to serve ads based on your prior visits to our website and other sites on the Internet. You may opt out of personalized advertising by visiting Google's Ads Settings at https://www.google.com/settings/ads"
+          - "Google Analytics: We use Google Analytics to understand how visitors use our site. This data is anonymized and aggregated."
+          - "Functional cookies: Used to remember language preferences and session data."
+        opt_out: "You can disable cookies in your browser settings. Please note that disabling cookies may affect the functionality of some parts of this website. For more information about Google's privacy practices, visit https://policies.google.com/privacy"
+
+      third_parties:
+        title: "5. Third-Party Data Sharing"
+        body: "We share your personal information only in the following circumstances:"
+        items:
+          - "With the service provider (tour operator, car rental, accommodation) necessary to fulfill your booking"
+          - "With Google LLC for advertising and analytics purposes, subject to Google's Privacy Policy"
+          - "When required by law or regulation"
+        note: "We do not sell, rent, or trade your personal information to any third parties for marketing purposes."
+
+      data_retention:
+        title: "6. Data Retention"
+        body: "We retain your personal information for as long as necessary to fulfill the purposes described in this policy, or as required by applicable law. Booking-related data is typically retained for 2 years."
+
+      your_rights:
+        title: "7. Your Rights"
+        body: "You have the right to:"
+        items:
+          - "Access the personal information we hold about you"
+          - "Request correction of inaccurate data"
+          - "Request deletion of your personal data"
+          - "Withdraw consent at any time"
+        contact: "To exercise any of these rights, please contact us at hello@sunnydr.com"
+
+      security:
+        title: "8. Data Security"
+        body: "We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction. However, no data transmission over the Internet can be guaranteed to be 100% secure."
+
+      changes:
+        title: "9. Changes to This Policy"
+        body: "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date. We encourage you to review this policy periodically."
+
+      contact:
+        title: "10. Contact Us"
+        body: "If you have any questions about this Privacy Policy, please contact us:"
+        email: "Email: hello@sunnydr.com"
+        website: "Website: https://sunnydr.com"

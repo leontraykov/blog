@@ -1,0 +1,31 @@
+es:
+  navbar:
+    services: "Servicios"
+    check_booking: "Verificar reserva"
+    bookings: "Reservas"
+    excursions: "Excursiones"
+    cars: "Autos"
+    apartments: "Apartamentos"
+    blog: "Blog"
+    contacts: "Contactos"
+    contact: "Contacto"
+    admin: "Admin"
+    home: "Inicio"
+    blog: "Blog"
+
+  footer:
+    description: "Operador local de tours en Puerto Plata para huéspedes de hoteles y pasajeros de cruceros en Amber Cove y Taino Bay."
+    location_title: "Ubicación"
+    social_title: "Contacto"
+    copyright: "Todos los derechos reservados."
+    developed_by: "Desarrollo - "
+
+  breadcrumbs:
+    home: "Inicio"
+    tours: "Tours"
+
+  cookie_banner:
+    message: "Trajimos galletas 🍪 — digitales. Recuerdan tu idioma y hacen el sitio más cómodo. ¿Trato?"
+    accept: "Aceptar"
+    decline: "Rechazar"
+    privacy_link: "Política de Privacidad"

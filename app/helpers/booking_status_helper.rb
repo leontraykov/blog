@@ -1,0 +1,2 @@
+module BookingStatusHelper
+end

@@ -1,0 +1,58 @@
+<%#
+  Breadcrumbs with admin edit button
+
+  Required locals:
+  - breadcrumbs: array of hashes with :name, :path keys
+    Example: [
+      { name: 'Home', path: root_path, mobile_icon: '🏠' },
+      { name: 'Tours', path: tours_path, mobile_icon: '🏝️' },
+      { name: @tour.title, mobile_icon: nil }
+    ]
+
+  Optional locals:
+  - edit_path: string
+  - mobile_cta_text: string
+  - mobile_cta_path: string
+  - mobile_cta_class: string
+%>
+
+<div class="flex justify-between items-center mb-6">
+  <nav class="flex" aria-label="Breadcrumb">
+    <ol class="inline-flex items-center space-x-1 text-sm text-gray-500">
+      <% breadcrumbs.each_with_index do |crumb, index| %>
+        <li class="<%= 'flex items-center' if index > 0 %>">
+          <% if index > 0 %>
+            <svg class="w-4 h-4 mx-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+            </svg>
+          <% end %>
+
+          <% if crumb[:path].present? %>
+            <%= link_to crumb[:path], class: "hover:text-blue-600 transition-colors", data: { turbo: false } do %>
+              <% if crumb[:mobile_icon].present? %>
+                <span class="hidden sm:inline"><%= crumb[:name] %></span>
+                <span class="sm:hidden"><%= crumb[:mobile_icon] %></span>
+              <% else %>
+                <%= crumb[:name] %>
+              <% end %>
+            <% end %>
+          <% else %>
+            <span class="text-gray-900"><%= truncate(crumb[:name], length: crumb[:truncate] || 30) %></span>
+          <% end %>
+        </li>
+      <% end %>
+    </ol>
+  </nav>
+
+  <% if admin? && local_assigns[:edit_path].present? %>
+    <%= link_to edit_path, class: "bg-yellow-500 hover:bg-yellow-700 text-white font-bold py-1.5 px-3 rounded-full transition-all duration-300 transform hover:scale-[1.01] shadow-lg focus:outline-none" do %>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 0 1 1.13-1.897L16.863 4.487Zm0 0L19.5 7.125" />
+      </svg>
+    <% end %>
+  <% elsif local_assigns[:mobile_cta_path].present? %>
+    <%= link_to mobile_cta_path, class: local_assigns[:mobile_cta_class] || "bg-gradient-to-r from-blue-600 to-teal-600 hover:from-blue-700 hover:to-teal-700 text-white font-bold py-1.5 px-3 rounded-full transition-all duration-300 transform hover:scale-[1.01] shadow-lg focus:outline-none md:hidden" do %>
+      <%= local_assigns[:mobile_cta_text] || 'Book Now' %>
+    <% end %>
+  <% end %>
+</div>

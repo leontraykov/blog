@@ -1,0 +1,33 @@
+<div
+  id="cookie-banner"
+  data-controller="cookie-consent"
+  class="fixed bottom-0 left-0 right-0 z-50 hidden"
+>
+  <div class="bg-gradient-to-br from-blue-800 to-teal-600 shadow-xl">
+    <div class="absolute inset-0 bg-white/10 backdrop-blur-md border-t border-white/20"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="text-sm text-white/90 text-center sm:text-left">
+        🍪 <%= t("cookie_banner.message") %>
+        <%= link_to t("cookie_banner.privacy_link"), privacy_policy_path, class: "underline hover:text-amber-300 transition-colors ml-1" %>
+      </p>
+
+      <div class="flex gap-3 flex-shrink-0">
+        <button
+          data-action="cookie-consent#decline"
+          class="px-4 py-2 text-sm text-white/80 border border-white/30 rounded-full hover:bg-white/10 transition-all duration-300"
+        >
+          <%= t("cookie_banner.decline") %> 😔
+        </button>
+        <button
+          data-action="cookie-consent#accept"
+          class="px-5 py-2 text-sm font-semibold rounded-full
+                 bg-gradient-to-r from-amber-400 to-amber-500
+                 text-gray-900 hover:-translate-y-0.5 transition-all duration-300 shadow-lg"
+        >
+          <%= t("cookie_banner.accept") %> 🎉
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

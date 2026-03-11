@@ -1,0 +1,76 @@
+es:
+  privacy_policy:
+    title: "Política de Privacidad"
+    last_updated: "Última actualización: 18 de febrero de 2026"
+    intro: "SunnyDR.com («nosotros», «nuestro») opera como agencia de viajes independiente e intermediario que conecta a los viajeros con operadores turísticos locales, empresas de transporte y propietarios de alojamientos en la República Dominicana. Esta Política de Privacidad explica cómo recopilamos, utilizamos y protegemos su información personal."
+
+    sections:
+      intermediary:
+        title: "1. Aviso Importante — Somos un Intermediario"
+        body: "SunnyDR.com actúa únicamente como agente e intermediario. Facilitamos reservas y conectamos a los clientes con proveedores de servicios independientes (operadores turísticos, empresas de alquiler de coches, propietarios de alojamientos). No somos el proveedor directo de servicios turísticos, de transporte ni de alojamiento. El servicio final lo prestan operadores terceros, sujeto a sus propios términos y condiciones. SunnyDR.com no asume responsabilidad alguna por las acciones, omisiones o calidad de los servicios prestados por operadores terceros."
+
+      data_collected:
+        title: "2. Información que Recopilamos"
+        body: "Cuando envía un formulario de reserva o consulta en nuestro sitio web, recopilamos la siguiente información personal:"
+        items:
+          - "Nombre completo"
+          - "Número de teléfono"
+          - "Dirección de correo electrónico"
+          - "Detalles del servicio solicitado (tour, vehículo, alojamiento, fechas, número de huéspedes)"
+        additional: "También recopilamos automáticamente datos técnicos cuando visita nuestro sitio: dirección IP, tipo de navegador, páginas visitadas y tiempo de permanencia. Estos datos se recopilan mediante cookies y herramientas de análisis."
+
+      use_of_data:
+        title: "3. Cómo Utilizamos su Información"
+        body: "Utilizamos su información personal para:"
+        items:
+          - "Procesar y confirmar su solicitud de reserva"
+          - "Ponernos en contacto con usted en relación con su consulta"
+          - "Transferir sus datos al proveedor de servicios correspondiente para gestionar su reserva"
+          - "Enviar confirmaciones de reserva e información de viaje relevante"
+          - "Mejorar nuestro sitio web y servicios"
+
+      cookies:
+        title: "4. Cookies y Google AdSense"
+        body: "Nuestro sitio web utiliza cookies — pequeños archivos de texto almacenados en su dispositivo — para mejorar la experiencia del usuario y mostrar publicidad. En concreto:"
+        items:
+          - "Google AdSense: Utilizamos Google AdSense para mostrar anuncios. Google utiliza cookies (incluida la cookie de DoubleClick) para mostrar anuncios basados en sus visitas anteriores a nuestro sitio y a otros sitios de Internet. Puede optar por no recibir publicidad personalizada en la Configuración de anuncios de Google: https://www.google.com/settings/ads"
+          - "Google Analytics: Utilizamos Google Analytics para comprender cómo los visitantes utilizan nuestro sitio. Los datos son anónimos y agregados."
+          - "Cookies funcionales: Se utilizan para recordar las preferencias de idioma y los datos de sesión."
+        opt_out: "Puede desactivar las cookies en la configuración de su navegador. Tenga en cuenta que desactivarlas puede afectar al funcionamiento de algunas partes del sitio. Para más información sobre las prácticas de privacidad de Google, visite https://policies.google.com/privacy"
+
+      third_parties:
+        title: "5. Compartir Datos con Terceros"
+        body: "Compartimos su información personal únicamente en los siguientes casos:"
+        items:
+          - "Con el proveedor de servicios (operador turístico, alquiler de coches, alojamiento) necesario para gestionar su reserva"
+          - "Con Google LLC para fines publicitarios y analíticos, sujeto a la Política de Privacidad de Google"
+          - "Cuando lo exija la ley o la normativa aplicable"
+        note: "No vendemos, alquilamos ni cedemos su información personal a terceros con fines de marketing."
+
+      data_retention:
+        title: "6. Conservación de Datos"
+        body: "Conservamos su información personal durante el tiempo necesario para cumplir los fines descritos en esta política o según lo exija la legislación aplicable. Los datos relacionados con reservas se conservan habitualmente durante 2 años."
+
+      your_rights:
+        title: "7. Sus Derechos"
+        body: "Usted tiene derecho a:"
+        items:
+          - "Acceder a la información personal que conservamos sobre usted"
+          - "Solicitar la corrección de datos inexactos"
+          - "Solicitar la eliminación de sus datos personales"
+          - "Retirar su consentimiento en cualquier momento"
+        contact: "Para ejercer cualquiera de estos derechos, póngase en contacto con nosotros en hello@sunnydr.com"
+
+      security:
+        title: "8. Seguridad de los Datos"
+        body: "Aplicamos medidas técnicas y organizativas adecuadas para proteger su información personal contra accesos no autorizados, alteraciones, divulgaciones o destrucción. No obstante, ninguna transmisión de datos por Internet puede garantizarse al 100%."
+
+      changes:
+        title: "9. Cambios en esta Política"
+        body: "Podemos actualizar esta Política de Privacidad periódicamente. Los cambios se publicarán en esta página con la fecha actualizada. Le recomendamos que revise esta política periódicamente."
+
+      contact:
+        title: "10. Contáctenos"
+        body: "Si tiene alguna pregunta sobre esta Política de Privacidad, contáctenos:"
+        email: "Correo electrónico: hello@sunnydr.com"
+        website: "Sitio web: https://sunnydr.com"

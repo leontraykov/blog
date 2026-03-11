@@ -1,0 +1,16 @@
+<div class="bg-gradient-to-br from-blue-600 to-teal-600 rounded-2xl shadow-xl p-6 text-white relative overflow-hidden">
+  <div class="absolute inset-0 bg-white/10 backdrop-blur-md"></div>
+  <div class="relative z-10">
+    <h3 class="p-2 text-blue-700 bg-white/70 rounded-full text-2xl font-bold mb-3">
+      <%= local_assigns[:emoji] || '📝' %> <%= local_assigns[:title] || t('blog_section.cta_title') %>
+    </h3>
+    <p class="mb-6 text-blue-100">
+      <%= local_assigns[:description] || t('blog_section.cta_description') %>
+    </p>
+    <%= link_to local_assigns[:button_path] || blog_path,
+        class: "block w-full bg-white text-blue-600 hover:bg-gray-100 font-bold py-3 px-4 rounded-full text-center transition-all duration-300 transform hover:scale-105 shadow-lg",
+        data: { turbo: false } do %>
+      <%= local_assigns[:button_text] || t('blog_section.cta_button_text') %> →
+    <% end %>
+  </div>
+</div>

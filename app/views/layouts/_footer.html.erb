@@ -1,0 +1,18 @@
+<footer class="bg-gradient-to-br from-indigo-950 to-slate-950 text-white mt-auto">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+      <div>
+        <h3 class="text-2xl font-bold">Blog</h3>
+        <p class="text-gray-400 mt-2"><%= t('footer.description') %></p>
+      </div>
+
+      <div>
+        <%= link_to t("privacy_policy.title"), privacy_policy_path, class: "text-gray-400 hover:text-white transition-colors" %>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+      <p>&copy; <%= Date.current.year %> Blog. <%= t('footer.copyright') %></p>
+    </div>
+  </div>
+</footer>

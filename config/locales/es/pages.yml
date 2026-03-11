@@ -1,0 +1,329 @@
+es:
+  hero:
+    title_line1: "Siempre hay sol en"
+    title_line2: "República Dominicana"
+    subtitle: "Costa Norte de República Dominicana"
+    description: "Salta por las cascadas, navega el Caribe, conduce buggies por la selva desde Sosúa y Cabarete"
+    explore_tours: "Ver excursiones"
+    get_in_touch: "Hacer una consulta"
+
+  why_choose_us:
+    sunny_days: "Días soleados al año"
+    google_rating: "Valoración Google"
+    top_adventures: "Mejores Aventuras"
+    hotel_pickup: "Recogida en hotel incluida"
+
+  seo_content:
+    title: "Excursiones en Puerto Plata y Costa Norte"
+    intro: "Organizamos excursiones en Puerto Plata para visitantes alojados en Sosúa, Cabarete o que llegan al puerto de cruceros Amber Cove. Tours en la costa norte de República Dominicana con transporte desde hoteles y terminales de cruceros."
+    details: "Salta las Cascadas de Damajagua, cabalga por la playa, vuela en tirolesa por bosques de montaña, navega en catamarán, pesca en alta mar o conduce buggies todoterreno. Grupos reducidos, puntos de encuentro claros y transporte puntual desde hoteles y puertos de cruceros."
+    coverage_title: "Zonas de recogida"
+    location_1: "Sosúa y Cabarete"
+    location_2: "Playa Dorada y Cofresí"
+    location_3: "Amber Cove y Taino Bay"
+    location_4: "Hoteles de Puerto Plata"
+    feature_1: "Valoración 5.0 en Google"
+    feature_2: "Recogida en hotel incluida"
+    feature_3: "Apto para pasajeros de cruceros"
+
+  google_reviews:
+    rating: "5.0 en Google"
+    title: "Opiniones de nuestros clientes"
+    review_1: "Muy buena organización y comunicación clara. El guía explicó todo con calma y sin prisas."
+    review_2: "Excelente relación calidad-precio. Recogida puntual y equipo muy amable."
+    review_3: "Servicio profesional y fácil de coordinar. Volveríamos a reservar."
+    country_us: "Estados Unidos"
+    country_canada: "Canadá"
+    country_france: "Francia"
+    read_more: "Ver todas las reseñas en Google Maps"
+
+  home_tours:
+    title: "Excursiones populares en Puerto Plata"
+    subtitle: "Lo que más disfrutan nuestros visitantes"
+    view_all: "Ver todas las excursiones"
+    no_tours: "No hay excursiones disponibles en este momento."
+
+  blog_section:
+    label: "Del blog"
+    title: "Últimas historias"
+    view_all: "Ver todo"
+    view_all_articles: "Ver todos los artículos"
+    min_read: "min de lectura"
+    read_also: "Lee también"
+    cta_title: "¿Listo para la Aventura?"
+    cta_description: "¡Reserva tu excursión de ensueño y crea recuerdos inolvidables en República Dominicana!"
+    cta_button_text: "Ver Todos los Tours"
+    views: "vistas"
+    min_short: "min"
+    share_article: "Compartir este artículo"
+    email_button: "Correo"
+    email_body_prefix: "Echa un vistazo a este artículo:"
+    back_to_articles: "Volver a todos los artículos"
+
+  blog_index:
+    title: "Blog de Viajes"
+    subtitle: "Historias y guías de la costa norte de República Dominicana"
+    featured: "⭐ Destacado"
+    recent_articles: "Últimas publicaciones"
+    min_read: "min de lectura"
+    min: "min"
+    views: "vistas"
+    no_articles_title: "Próximamente"
+    no_articles_text: "Nuevos artículos y guías en camino."
+
+  tours_index:
+    title: "Todos los Tours y Excursiones"
+    description: "Catálogo completo de tours y excursiones con salidas desde Sosúa, Cabarete y el puerto de cruceros Amber Cove. Recogida en hotel incluida, guías profesionales."
+    count: "Aventuras disponibles"
+    free_pickup: "Recogida en hotel incluida"
+    rating: "Valoración"
+    no_tours_title: "Aún no hay tours"
+    no_tours_text: "Nuevas aventuras próximamente. ¡Vuelve pronto!"
+
+  tour_card:
+    default_category: "Aventura"
+    max_participants: "Máx %{count}"
+    per_person: "por persona"
+    book_now: "Reservar"
+
+  tours_show:
+    book_this_tour: "Reservar"
+    island_paradise: "Paraíso isleño"
+    default_category: "Aventura"
+
+  tour_features:
+    max_group: "Grupo Máx"
+    people_count: "%{count} personas"
+    duration: "Duración"
+    price: "Precio"
+    price_value: "$%{price} por persona"
+    whats_included: "Qué Incluye"
+
+  tour_cross_sell:
+    title: "También Te Puede Gustar"
+    price_per_person: "$%{price} por persona"
+
+  booking_form:
+    title: "Reservar Tour"
+    subtitle: "Reserve su lugar hoy"
+    errors:
+      title: "Corrija los errores:"
+    fields:
+      guest_name: "Nombre Completo"
+      guest_phone: "Teléfono"
+      guest_email: "Email"
+      tour_date: "Fecha"
+      adults: "Adultos"
+      children: "Niños"
+      pickup_point: "Punto de Recogida"
+      notes: "Solicitudes Especiales"
+    placeholders:
+      guest_name: "Su nombre completo"
+      guest_phone: "+1 (849) 123-4567"
+      guest_email: "su.email@ejemplo.com"
+      tour_date: "Seleccione fecha"
+      pickup_point: "Hotel o dirección"
+      notes: "Solicitudes especiales o restricciones"
+    hints:
+      tour_date: "Solo fechas disponibles"
+    pricing:
+      adults: "Adultos"
+      children: "Niños"
+      total: "Total"
+    submit: "Reservar"
+    recaptcha:
+      text: "Protegido por reCAPTCHA y Google"
+      privacy: "Privacidad"
+      and: "y"
+      terms: "Términos"
+      apply: "aplican."
+
+  cars_index:
+    title: "Alquiler de Autos en República Dominicana"
+    subtitle: "Elige entre nuestra selección de autos de calidad. Explora República Dominicana a tu ritmo con precios competitivos y excelente servicio."
+    no_cars_title: "Aún no hay autos disponibles"
+    no_cars_text: "¡Vuelve pronto para ver nuestras opciones de alquiler!"
+    intro_text: "Explora la República Dominicana a tu ritmo con un auto de alquiler confiable. Ofrecemos vehículos bien mantenidos con transmisión automática, aire acondicionado y seguro incluido. Recoge en Sosúa o Puerto Plata y recorre la impresionante costa norte — playas escondidas, pueblos de montaña, todo cerca. Ya sea un compacto para la ciudad o un SUV para aventuras, tenemos la opción ideal para tu estadía."
+
+  apartments_index:
+    title: "Alquileres Vacacionales en República Dominicana"
+    subtitle: "Reserve apartamentos cómodos y alquileres vacacionales en República Dominicana. Propiedades frente al mar con vistas impresionantes y excelentes ubicaciones."
+    no_apartments_title: "Aún no hay apartamentos disponibles"
+    no_apartments_text: "¡Vuelve pronto para ver nuestras opciones de alquiler vacacional!"
+    intro_text: "Encuentra tu alojamiento ideal en la costa norte de la República Dominicana. Nuestros apartamentos y villas en Sosúa y Puerto Plata ofrecen comodidad, privacidad y vistas al océano a precios justos. Desde acogedores estudios para parejas hasta amplios apartamentos para familias — todos con Wi-Fi, aire acondicionado y cocina equipada. Vive como un local, a pasos de la playa."
+
+  contact:
+    title: "Contacto"
+    about_title: "Sobre "
+    about_text: "Operador local en Puerto Plata. Organizamos tours por la costa norte con recogida desde Sosúa, Cabarete y puertos de cruceros."
+    schedule: "Abierto 24/7"
+    small_groups_title: "Grupos Pequeños"
+    small_groups_text: "Tours personalizados, nunca saturados"
+    support_title: "Siempre Disponibles"
+    support_text: "Teléfono, WhatsApp, email en cualquier momento"
+    price_title: "Precios Claros"
+    price_text: "Sin cargos ocultos, pagas lo que ves"
+    safe_title: "Seguro y Asegurado"
+    safe_text: "Seguro y protocolos de seguridad incluidos"
+    faq_title: "Preguntas Frecuentes"
+    faq_q1: "¿Con cuánta anticipación reservar?"
+    faq_a1: "Recomendamos 5-7 días antes, mínimo 48 horas. Temporada alta (dic-abr) se llena más rápido. A veces aceptamos reservas el mismo día."
+    faq_q2: "¿Incluye recogida en hotel?"
+    faq_a2: "Sí, recogida gratis desde hoteles en Puerto Plata, Sosúa, Cabarete. Solo dinos tu hotel al reservar."
+    faq_q3: "¿Qué idiomas hablan los guías?"
+    faq_a3: "Inglés y español. Otros idiomas (francés, alemán, ruso) disponibles con aviso previo."
+    faq_q4: "¿Son bienvenidos los niños?"
+    faq_a4: "Sí, la mayoría de tours son para familias con tarifas especiales para niños. Algunas actividades tienen restricciones de edad."
+
+  booking:
+    received:
+      title: "Reserva recibida ✨"
+      subtitle: "Estamos revisando tu solicitud y la confirmaremos en breve."
+      booking_number: "Reserva #"
+
+      your_experience: "Tu experiencia"
+      view_details: "Ver detalles"
+
+      date: "Fecha"
+      duration: "Duración"
+      group_size: "Tamaño del grupo"
+      participants: "Participantes"
+      category: "Categoría"
+      default_category: "Aventura"
+      price_per_adult: "Precio / Adulto"
+
+      up_to_guests:
+        one: "Hasta %{count} persona"
+        other: "Hasta %{count} personas"
+
+      adults:
+        one: "%{count} Adulto"
+        other: "%{count} Adultos"
+
+      children:
+        one: "%{count} Niño"
+        other: "%{count} Niños"
+
+      guest_information: "Información del huésped"
+      name: "Nombre"
+      email: "Correo electrónico"
+      phone: "Teléfono"
+      special_requests: "Solicitudes especiales"
+
+      total_paid: "Total pagado"
+      status: "Estado"
+
+      next_steps_title: "Qué sucede ahora"
+      step1: "Recibirás un correo de confirmación en 15 minutos."
+      step2: "Nuestro gestor se pondrá en contacto contigo en 24 horas."
+      step3: "Prepárate para una experiencia inolvidable 🌴"
+
+      explore_more: "Explorar más experiencias"
+      contact_support: "Contactar soporte"
+
+    statuses:
+      pending: "Pendiente de confirmación"
+      confirmed: "Confirmada"
+      cancelled: "Cancelada"
+      completed: "Completada"
+
+  booking_status:
+    search_another: "Buscar Otra Reserva"
+    found_title: "¡Reserva Encontrada!"
+    confirmation_number: "Confirmación #"
+    
+    status_pending_title: "Su reserva está pendiente de confirmación"
+    status_confirmed_title: "¡Su reserva está confirmada!"
+    status_cancelled_title: "Su reserva ha sido cancelada"
+    
+    status_pending_description: "Le contactaremos dentro de 24 horas para confirmar todos los detalles."
+    status_confirmed_description: "¡Prepárese para una experiencia increíble! Los detalles finales se enviarán más cerca de la fecha."
+    status_cancelled_description: "Si tiene alguna pregunta sobre la cancelación, contáctenos."
+    
+    bookable_types:
+      tour: "Tour"
+      car: "Carro"
+      apartment: "Apartamento"
+    
+    details: "Detalles"
+    default_category: "Aventura"
+    your_booking_details: "Detalles de Su Reserva"
+    
+    fields:
+      duration: "Duración"
+      category: "Categoría"
+      model_year: "Modelo / Año"
+      seats: "Asientos"
+      transmission: "Transmisión"
+      fuel_type: "Tipo de Combustible"
+      bedrooms: "Dormitorios"
+      bathrooms: "Baños"
+      max_guests: "Huéspedes Máx"
+      address: "Dirección"
+      guest_name: "Nombre del Huésped"
+      email: "Correo"
+      phone: "Teléfono"
+      pickup_location: "Lugar de Recogida"
+      return_location: "Lugar de Devolución"
+      tour_date: "Fecha del Tour"
+      participants: "Participantes"
+      pickup_date: "Fecha de Recogida"
+      return_date: "Fecha de Devolución"
+      rental_duration: "Duración del Alquiler"
+      checkin: "Entrada"
+      checkout: "Salida"
+      guests: "Huéspedes"
+      nights: "Noches"
+      special_requests: "Solicitudes Especiales"
+    
+    adults_count:
+      one: "%{count} Adulto"
+      other: "%{count} Adultos"
+    children_count:
+      one: "%{count} Niño"
+      other: "%{count} Niños"
+    days_count:
+      one: "%{count} día"
+      other: "%{count} días"
+    guests_count:
+      one: "%{count} Huésped"
+      other: "%{count} Huéspedes"
+    nights_count:
+      one: "%{count} noche"
+      other: "%{count} noches"
+    day:
+      one: "día"
+      other: "días"
+    night:
+      one: "noche"
+      other: "noches"
+    
+    at: "a las"
+    total_amount: "Monto Total"
+    paid: "Pagado"
+    security_deposit: "Depósito de Seguridad (reembolsable)"
+    questions: "¿Preguntas sobre su reserva?"
+  
+    page_title: "Consultar Reserva"
+    page_subtitle: "Ingresa tu email y número de reserva para ver los detalles"
+    find_info_title: "Dónde encontrar tu número de reserva"
+    find_info_text: "Tras reservar, recibiste un email con tu número de reserva (como 1, 2, 3...). Usa ese número y tu email para ver detalles del tour, estado de pago y punto de encuentro."
+    email_label: "Email"
+    email_placeholder: "Email usado al reservar"
+    email_hint: "Mismo email que usaste al reservar"
+    booking_id_label: "Número de Reserva"
+    booking_id_placeholder: "ej., 1, 2, 3..."
+    booking_id_hint: "Del email de confirmación"
+    submit_button: "Buscar Reserva"
+    recaptcha_notice: "Este sitio está protegido por reCAPTCHA y se aplican la"
+    privacy_policy: "Política de Privacidad"
+    terms_of_service: "Términos de Servicio"
+    recaptcha_apply: "de Google"
+    help_title: "¿Preguntas?"
+    q1_title: "¿No encuentras el email de confirmación?"
+    q1_text: "Revisa spam. El email es de hello@sunnydr.com. ¿Aún nada? Contáctanos."
+    q2_title: "¿Necesitas cambiar o cancelar?"
+    q2_text: "Contáctanos 24-48 horas antes del tour. Los cambios dependen de disponibilidad."
+    q3_title: "¿No encuentras tu reserva?"
+    q3_text: "Verifica errores en tu email. El número de reserva es solo un número. ¿Sigue sin funcionar? Escríbenos."
+    contact_title: "¿Necesitas ayuda?"

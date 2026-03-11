@@ -1,0 +1,76 @@
+de:
+  privacy_policy:
+    title: "Datenschutzerklaerung"
+    last_updated: "Zuletzt aktualisiert: 18. Februar 2026"
+    intro: "SunnyDR.com (wir, uns, unser) ist ein unabhängiges Reisebüro und Vermittler, das Reisende mit lokalen Reiseveranstaltern, Transportunternehmen und Unterkunftsanbietern in der Dominikanischen Republik verbindet. Diese Datenschutzerklärung erläutert, wie wir Ihre personenbezogenen Daten erheben, verwenden und schützen."
+
+    sections:
+      intermediary:
+        title: "1. Wichtiger Hinweis - Wir sind ein Vermittler"
+        body: "SunnyDR.com handelt ausschließlich als Vermittler. Wir erleichtern Buchungen und verbinden Kunden mit unabhängigen Dienstleistern (Reiseveranstaltern, Autovermietungen, Unterkunftsanbietern). Wir sind nicht der direkte Anbieter von Touren, Transport- oder Unterkunftsdienstleistungen. Die eigentliche Leistung wird von Drittanbietern erbracht, die ihren eigenen Geschäftsbedingungen unterliegen. SunnyDR.com übernimmt keine Haftung für Handlungen, Unterlassungen oder die Qualität der von Drittanbietern erbrachten Leistungen."
+
+      data_collected:
+        title: "2. Erhobene Daten"
+        body: "Wenn Sie ein Buchungs- oder Anfrageformular auf unserer Website ausfüllen, erheben wir folgende personenbezogene Daten:"
+        items:
+          - "Vollständiger Name"
+          - "Telefonnummer"
+          - "E-Mail-Adresse"
+          - "Details zur gewünschten Leistung (Tour, Fahrzeug, Unterkunft, Datum, Personenanzahl)"
+        additional: "Wir erheben automatisch technische Daten bei Ihrem Website-Besuch: IP-Adresse, Browsertyp, besuchte Seiten und Verweildauer. Diese Daten werden über Cookies und Analysetools erhoben."
+
+      use_of_data:
+        title: "3. Verwendung Ihrer Daten"
+        body: "Wir verwenden Ihre personenbezogenen Daten, um:"
+        items:
+          - "Ihre Buchungsanfrage zu bearbeiten und zu bestätigen"
+          - "Sie bezüglich Ihrer Anfrage zu kontaktieren"
+          - "Ihre Daten an den zuständigen Dienstleister zur Buchungsabwicklung weiterzuleiten"
+          - "Buchungsbestätigungen und relevante Reiseinformationen zu versenden"
+          - "Unsere Website und unsere Dienstleistungen zu verbessern"
+
+      cookies:
+        title: "4. Cookies und Google AdSense"
+        body: "Unsere Website verwendet Cookies zur Verbesserung der Nutzererfahrung und zur Anzeige von Werbung. Im Einzelnen:"
+        items:
+          - "Google AdSense: Wir verwenden Google AdSense zur Schaltung von Werbeanzeigen. Google verwendet Cookies für personalisierte Werbung. Opt-out unter https://www.google.com/settings/ads"
+          - "Google Analytics: Zur Analyse des Nutzerverhaltens. Daten werden anonymisiert und aggregiert."
+          - "Funktionale Cookies: Für Spracheinstellungen und Sitzungsdaten."
+        opt_out: "Sie können Cookies in Ihren Browsereinstellungen deaktivieren. Weitere Informationen: https://policies.google.com/privacy"
+
+      third_parties:
+        title: "5. Datenweitergabe an Dritte"
+        body: "Wir geben Ihre personenbezogenen Daten nur in folgenden Fällen weiter:"
+        items:
+          - "An den Dienstleister zur Buchungsabwicklung"
+          - "An Google LLC für Werbe- und Analysezwecke gemäß der Google-Datenschutzrichtlinie"
+          - "Wenn dies gesetzlich vorgeschrieben ist"
+        note: "Wir verkaufen Ihre personenbezogenen Daten nicht zu Marketingzwecken."
+
+      data_retention:
+        title: "6. Datenspeicherung"
+        body: "Wir speichern Ihre Daten so lange wie nötig. Buchungsbezogene Daten werden in der Regel 2 Jahre aufbewahrt."
+
+      your_rights:
+        title: "7. Ihre Rechte"
+        body: "Sie haben das Recht:"
+        items:
+          - "Auf Auskunft über gespeicherte Daten"
+          - "Auf Berichtigung unrichtiger Daten"
+          - "Auf Löschung Ihrer Daten"
+          - "Ihre Einwilligung jederzeit zu widerrufen"
+        contact: "Kontakt: hello@sunnydr.com"
+
+      security:
+        title: "8. Datensicherheit"
+        body: "Wir treffen geeignete technische und organisatorische Maßnahmen zum Schutz Ihrer Daten. Eine 100%ige Sicherheit der Datenübertragung im Internet kann jedoch nicht garantiert werden."
+
+      changes:
+        title: "9. Änderungen dieser Erklärung"
+        body: "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite veröffentlicht."
+
+      contact:
+        title: "10. Kontakt"
+        body: "Fragen zur Datenschutzerklärung?"
+        email: "E-Mail: hello@sunnydr.com"
+        website: "Website: https://sunnydr.com"

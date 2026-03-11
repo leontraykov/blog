@@ -1,0 +1,31 @@
+de:
+  navbar:
+    services: "Leistungen"
+    check_booking: "Buchung prüfen"
+    bookings: "Buchungen"
+    excursions: "Ausflüge"
+    cars: "Mietwagen"
+    apartments: "Apartments"
+    blog: "Blog"
+    contacts: "Kontakt"
+    contact: "Kontakt"
+    admin: "Admin"
+    home: "Startseite"
+    blog: "Blog"
+
+  footer:
+    description: "Lokaler Anbieter für Touren in Puerto Plata – für Hotelgäste und Kreuzfahrtpassagiere ab Amber Cove und Taino Bay."
+    location_title: "Standort"
+    social_title: "Kontakt"
+    copyright: "Alle Rechte vorbehalten."
+    developed_by: "Entwickelt von "
+
+  breadcrumbs:
+    home: "Startseite"
+    tours: "Touren"
+
+  cookie_banner:
+    message: "Wir haben Kekse mitgebracht 🍪 — digitale. Sie merken sich Ihre Sprache und machen die Seite besser. Einverstanden?"
+    accept: "Akzeptieren"
+    decline: "Ablehnen"
+    privacy_link: "Datenschutzerklärung"

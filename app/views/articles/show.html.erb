@@ -1,0 +1,79 @@
+<% content_for :title, @page_title %>
+<% content_for :description, @page_description %>
+<% content_for :head do %>
+  <%= article_structured_data(@article) %>
+  <%= breadcrumbs_structured_data([
+      { name: t('navigation.home'), url: root_url },
+      { name: t('navigation.blog'), url: blog_url },
+      { name: @article.title, url: article_url(@article) }
+    ]) %>
+  <%= render 'shared/meta_tags',
+      page_title: @page_title,
+      page_description: @page_description,
+      og_type: 'article',
+      og_url: article_url(@article),
+      og_image: article_og_image(@article),
+      item_title: @article.title,
+      published_at: @article.created_at,
+      updated_at: (@article.updated_at if @article.updated_at != @article.created_at) %>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+<% end %>
+
+<div class="min-h-screen bg-gradient-to-br from-blue-50 to-teal-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <%= render 'shared/breadcrumbs',
+        breadcrumbs: [
+          { name: t('navigation.home'), path: root_path },
+          { name: t('navigation.blog'), path: blog_path },
+          { name: @article.title, truncate: 30 }
+        ],
+        edit_path: (edit_admin_article_path(@article) if admin?) %>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <div class="lg:col-span-2">
+        <article class="bg-white rounded-2xl shadow-xl overflow-hidden">
+          <div class="p-8 md:p-12 border-b border-gray-100 bg-blue-50/20">
+            <%= render 'articles/meta_info', article: @article %>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight">
+              <%= @article.title %>
+            </h1>
+          </div>
+
+          <% if @article.images.attached? && @article.images.any? %>
+            <div class="p-4 md:p-8">
+              <%= render 'shared/image_gallery',
+                  images: @article.ordered_images,
+                  item_title: @article.title %>
+            </div>
+          <% end %>
+
+          <div class="p-8 md:p-12">
+            <%= render_markdown(@article.markdown_content) %>
+          </div>
+
+          <%= render 'articles/share_section',
+              article: @article,
+              article_url: article_url(@article.slug) %>
+        </article>
+
+        <div class="mt-8">
+          <%= link_to blog_path,
+              class: "inline-flex items-center text-gray-600 hover:text-blue-600 font-semibold transition-colors group",
+              data: { turbo: false } do %>
+            <svg class="w-5 h-5 mr-2 group-hover:-translate-x-1 transition-transform" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M12.707 5.293a1 1 0 010 1.414L9.414 10l3.293 3.293a1 1 0 01-1.414 1.414l-4-4a1 1 0 010-1.414l4-4a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+            </svg>
+            <%= t('blog_section.back_to_articles') %>
+          <% end %>
+        </div>
+      </div>
+
+      <div class="lg:col-span-1">
+        <%= render 'articles/related_articles', related_articles: @related_articles %>
+        <%= render 'articles/cta_block' %>
+      </div>
+    </div>
+  </div>
+</div>
+
+<%= render 'shared/swiper_scripts' %>

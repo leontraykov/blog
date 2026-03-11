@@ -1,0 +1,18 @@
+es:
+  meta:
+    default_title: "Tours en Puerto Plata | Excursiones República Dominicana"
+    default_description: "Tours y excursiones en Puerto Plata, Sosúa y Cabarete. Cascadas de Damajagua, buggy, catamarán y pesca en alta mar. Recogida en hotel incluida."
+
+  pages:
+    home:
+      title: "Tours en Puerto Plata | Excursiones desde Sosúa y Cabarete | Sunny DR"
+      description: "Excursiones en Puerto Plata que incluyen las Cascadas de Damajagua, tirolesa, cabalgatas, paseos en catamarán y tours en buggy. Recogida en hotel incluida. Ideal para pasajeros de cruceros."
+      og_title: "Tours y Excursiones en Puerto Plata | Costa Norte"
+      og_description: "Excursiones desde Sosúa, Cabarete y el puerto de cruceros Amber Cove. Transporte incluido y reserva online."
+      og_image_alt: "Tours en Puerto Plata República Dominicana"
+      twitter_title: "Tours en Puerto Plata"
+      twitter_description: "Excursiones con recogida en hotel desde Sosúa, Cabarete y Amber Cove."
+
+    privacy_policy:
+      title: "Política de Privacidad — SunnyDR"
+      description: "Conozca cómo SunnyDR.com recopila, utiliza y protege sus datos personales al reservar excursiones en República Dominicana."

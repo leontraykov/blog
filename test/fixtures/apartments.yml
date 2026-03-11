@@ -1,0 +1,29 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  title: MyString
+  slug: MyString
+  description: MyText
+  bedrooms: 1
+  bathrooms: 1
+  max_guests: 1
+  nightly_rate: 9.99
+  amenities: MyText
+  checkin_time: MyString
+  checkout_time: MyString
+  active: false
+  address: MyString
+
+two:
+  title: MyString
+  slug: MyString
+  description: MyText
+  bedrooms: 1
+  bathrooms: 1
+  max_guests: 1
+  nightly_rate: 9.99
+  amenities: MyText
+  checkin_time: MyString
+  checkout_time: MyString
+  active: false
+  address: MyString

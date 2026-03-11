@@ -1,0 +1,38 @@
+<%#
+  Partial for Open Graph, Twitter Cards meta tags
+
+  Required locals:
+  - page_title: string
+  - page_description: string
+  - og_type: string (default: 'website')
+  - og_url: string
+  - og_image: string (url)
+  - item_title: string (for og:title if different from page_title)
+
+  Optional locals:
+  - published_at: datetime (for articles)
+  - updated_at: datetime (for articles)
+%>
+
+<meta property="og:type" content="<%= local_assigns[:og_type] || 'website' %>">
+<meta property="og:url" content="<%= og_url %>">
+<meta property="og:title" content="<%= local_assigns[:item_title] || page_title %>">
+<meta property="og:description" content="<%= page_description %>">
+<meta property="og:image" content="<%= og_image %>">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="<%= local_assigns[:item_title] || page_title %>">
+<meta property="og:site_name" content="Sunny DR">
+<meta property="og:locale" content="<%= og_locale %>">
+
+<% if local_assigns[:published_at] %>
+  <meta property="article:published_time" content="<%= published_at.iso8601 %>">
+<% end %>
+<% if local_assigns[:updated_at] && updated_at != published_at %>
+  <meta property="article:modified_time" content="<%= updated_at.iso8601 %>">
+<% end %>
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="<%= local_assigns[:item_title] || page_title %>">
+<meta name="twitter:description" content="<%= page_description %>">
+<meta name="twitter:image" content="<%= og_image %>">

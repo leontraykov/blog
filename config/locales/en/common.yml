@@ -1,0 +1,31 @@
+en:
+  navbar:
+    services: "Services"
+    check_booking: "Check Booking"
+    bookings: "Bookings"
+    excursions: "Excursions"
+    cars: "Cars"
+    apartments: "Apartments"
+    blog: "Blog"
+    contacts: "Contacts"
+    contact: "Contact"
+    admin: "Admin"
+    home: "Home"
+    blog: "Blog"
+
+  footer:
+    description: "Local operator providing Puerto Plata tours for hotel guests and cruise passengers from Amber Cove and Taino Bay."
+    location_title: "Location"
+    social_title: "Contact Us"
+    copyright: "All rights reserved."
+    developed_by: "Developed by "
+
+  breadcrumbs:
+    home: "Home"
+    tours: "Tours"
+
+  cookie_banner:
+    message: "We brought cookies 🍪 — the digital kind. They help us remember your language and make the site work better. Deal?"
+    accept: "Accept"
+    decline: "Decline"
+    privacy_link: "Privacy Policy"

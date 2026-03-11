@@ -1,0 +1,53 @@
+service: tours
+
+# Образ в Docker Hub
+image: leontdr/tours
+
+# Ваш EC2 сервер
+servers:
+  web:
+    - 18.235.234.178
+
+proxy:
+  ssl: true
+  host: "sunnydr.com,www.sunnydr.com,excursionsdominicana.com,www.excursionsdominicana.com,caribbeanfairytale.com,www.caribbeanfairytale.com"
+
+# Docker Hub credentials
+registry:
+  username: leontdr
+  password:
+    - KAMAL_REGISTRY_PASSWORD
+
+# ENV переменные
+env:
+  secret:
+    - RAILS_MASTER_KEY
+  clear:
+    # Включаем Solid Queue в Puma
+    SOLID_QUEUE_IN_PUMA: true
+    
+    # Порт для Rails
+    PORT: 3000
+    
+    # Хост для продакшена
+    RAILS_SERVE_STATIC_FILES: true
+    
+    # Лог уровень
+    RAILS_LOG_TO_STDOUT: true
+
+# SSH конфигурация для пользователя deploy
+ssh:
+  user: deploy
+
+# Volumes для SQLite и Active Storage
+volumes:
+  - "tours_storage:/rails/storage"
+  - "/home/deploy/geolite2:/rails/db/geolite2"
+
+# Путь к ассетам
+asset_path: /rails/public/assets
+
+# Билдер
+builder:
+  arch: amd64
+  

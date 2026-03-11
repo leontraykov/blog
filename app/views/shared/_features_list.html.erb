@@ -1,0 +1,19 @@
+<%#
+  Required locals:
+  - items: array of strings
+  - title: string
+%>
+
+<div class="<%= 'border-t pt-6' if local_assigns[:border_top] != false %>">
+  <h3 class="text-xl font-bold text-gray-900 mb-4"><%= title %></h3>
+  <div class="grid <%= local_assigns[:columns] || 'grid-cols-1 md:grid-cols-2' %> gap-3">
+    <% items.each do |item| %>
+      <div class="flex items-center">
+        <svg class="w-5 h-5 text-<%= local_assigns[:icon_color] || 'green' %>-500 mr-3" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+          <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+        </svg>
+        <span class="text-gray-700"><%= item %></span>
+      </div>
+    <% end %>
+  </div>
+</div>

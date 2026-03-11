@@ -1,0 +1,25 @@
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <h1 class="text-3xl font-bold text-gray-900 mb-8">Admin Dashboard</h1>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+    <div class="bg-white rounded-xl shadow p-6">
+      <p class="text-sm text-gray-500">Total Articles</p>
+      <p class="text-3xl font-bold text-gray-900"><%= @articles_count %></p>
+    </div>
+    <div class="bg-white rounded-xl shadow p-6">
+      <p class="text-sm text-gray-500">Published</p>
+      <p class="text-3xl font-bold text-green-600"><%= @published_articles_count %></p>
+    </div>
+  </div>
+
+  <div class="flex gap-4">
+    <%= link_to "Manage Articles", admin_articles_path, class: "bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors" %>
+    <%= link_to "New Article", new_admin_article_path, class: "bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors" %>
+  </div>
+
+  <div class="mt-8 text-center">
+    <%= form_with url: admin_session_path, method: :delete, local: true, class: "inline" do |form| %>
+      <%= form.submit "Sign Out", class: "text-red-600 hover:text-red-900 text-sm font-medium bg-transparent border-none cursor-pointer", data: { confirm: "Sign out?" } %>
+    <% end %>
+  </div>
+</div>

@@ -1,0 +1,26 @@
+<% if related_articles.any? %>
+  <div class="bg-white rounded-2xl shadow-xl p-6 mb-6">
+    <h3 class="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+      <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+      </svg>
+      <%= t('blog_section.read_also') %>
+    </h3>
+    <div class="space-y-4">
+      <% related_articles.each do |related| %>
+        <%= link_to article_path(related.slug), class: "block group", data: { turbo: false } do %>
+          <div class="p-4 rounded-xl bg-gray-50 hover:bg-gradient-to-r hover:from-blue-50 hover:to-teal-50 border-2 border-transparent hover:border-blue-200 transition-all duration-300">
+            <h4 class="font-semibold text-gray-900 group-hover:text-blue-600 transition-colors mb-2 line-clamp-2">
+              <%= related.title %>
+            </h4>
+            <div class="flex items-center gap-2 text-xs text-gray-500">
+              <time><%= l(related.published_at, format: :short) %></time>
+              <span>•</span>
+              <span><%= related.reading_time %> <%= t('blog_section.min_short') %></span>
+            </div>
+          </div>
+        <% end %>
+      <% end %>
+    </div>
+  </div>
+<% end %>
