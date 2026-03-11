@@ -10,7 +10,6 @@
     </div>
 
     <%= form_with url: admin_session_path, local: true, class: "mt-8 space-y-6" do |form| %>
-      <%= recaptcha_v3(action: 'admin_login', site_key: Rails.application.credentials.dig(:recaptcha, :site_key)) %>
 
       <div class="rounded-md shadow-sm -space-y-px">
         <div>
