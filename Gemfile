@@ -76,7 +76,7 @@ gem "recaptcha", "~> 5.21"
 gem "sitemap_generator", "~> 6.3"
 
 gem "marksmith", "~> 0.4.7"
-gem "commonmarker", "~> 2.5"
+gem "commonmarker", "~> 2.7"
 
 gem "maxminddb", "~> 0.1.22"
 
